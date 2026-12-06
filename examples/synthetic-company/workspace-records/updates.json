@@ -1,0 +1,20 @@
+[
+ {
+  "id": "G-01",
+  "title": "Example: core update announced",
+  "announced": "2026-11-24",
+  "rollout": "Check the Search Status Dashboard",
+  "completed": "—",
+  "type": "Core update",
+  "category": "Algorithm update",
+  "changed": "Example record showing how a Google change is logged. Check official sources for real dates.",
+  "source": "https://status.search.google.com/summary",
+  "affects": "All indexed pages",
+  "pages": "All",
+  "impact": "None recorded yet",
+  "action": "Do not change pages because of it; compare Search Console data before and after the rollout",
+  "owner": "SEO lead",
+  "status": "Announced – not started",
+  "reviewed": "2026-12-01"
+ }
+]

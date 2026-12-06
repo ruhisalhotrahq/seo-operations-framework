@@ -1,0 +1,122 @@
+{
+  "_note": "Open decisions. The automation reads this file; it never changes it. Set status to 'decided' with answer, decided_by and decided_on.",
+  "D0": {
+    "question": "Sign-off of the page architecture as a whole",
+    "owner": "Operator + founder",
+    "kind": "business",
+    "status": "open",
+    "answer": null
+  },
+  "D1": {
+    "question": "Market focus",
+    "owner": "Founder",
+    "kind": "business",
+    "status": "open",
+    "answer": null
+  },
+  "D2": {
+    "question": "Are maintenance plans sold on their own",
+    "owner": "Founder + product",
+    "kind": "business",
+    "status": "open",
+    "answer": null
+  },
+  "D3": {
+    "question": "Is there a real, showable technician skills checklist for the trade page",
+    "owner": "Product",
+    "kind": "business",
+    "status": "open",
+    "answer": null
+  },
+  "D4": {
+    "question": "Position the dispatch assistant as 'AI dispatch software'",
+    "owner": "Founder + marketing",
+    "kind": "business",
+    "status": "open",
+    "answer": null
+  },
+  "D5": {
+    "question": "Is the public job board a growth channel or a user feature",
+    "owner": "Founder",
+    "kind": "business",
+    "status": "open",
+    "answer": null
+  },
+  "D6": {
+    "question": "Does /owner host the logged-in app",
+    "owner": "Engineering",
+    "kind": "engineering",
+    "status": "open",
+    "answer": null
+  },
+  "D7": {
+    "question": "Lead name in titles and og:site_name",
+    "owner": "Founder",
+    "kind": "business",
+    "status": "open",
+    "answer": null
+  },
+  "D8": {
+    "question": "Confirm second-audience page address /for-technicians",
+    "owner": "Marketing + engineering",
+    "kind": "business",
+    "status": "open",
+    "answer": null
+  },
+  "D9": {
+    "question": "Publish pricing",
+    "owner": "Founder + finance",
+    "kind": "business",
+    "status": "open",
+    "answer": null
+  },
+  "D10": {
+    "question": "Privacy clearance for job, company and profile data on indexable pages",
+    "owner": "Legal / privacy",
+    "kind": "privacy",
+    "status": "open",
+    "answer": null
+  },
+  "D11": {
+    "question": "Legal rules for naming competitors",
+    "owner": "Legal",
+    "kind": "legal",
+    "status": "open",
+    "answer": null
+  },
+  "SP1": {
+    "question": "Standing proposal: no blog",
+    "owner": "Operator + founder",
+    "kind": "business",
+    "status": "open",
+    "answer": null
+  },
+  "SP2": {
+    "question": "Standing proposal: no programmatic pages",
+    "owner": "Operator + founder",
+    "kind": "business",
+    "status": "open",
+    "answer": null
+  },
+  "SP3": {
+    "question": "Standing proposal: product pages under /product/",
+    "owner": "Operator + founder",
+    "kind": "business",
+    "status": "open",
+    "answer": null
+  },
+  "SP4": {
+    "question": "Standing proposal: unknown URLs return 404",
+    "owner": "Operator + engineering",
+    "kind": "business",
+    "status": "open",
+    "answer": null
+  },
+  "SP5": {
+    "question": "Standing proposal: excluded keyword clusters never targeted",
+    "owner": "Operator",
+    "kind": "business",
+    "status": "open",
+    "answer": null
+  }
+}

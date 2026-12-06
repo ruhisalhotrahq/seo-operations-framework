@@ -1,0 +1,647 @@
+{
+  "_note": "Reusable template and field specification. required: must be present. approver: role whose sign-off is recorded in the content file. highRisk approvers mark 'approval-required' fields. decision: field cannot be released until that decision is recorded.",
+  "highRiskApprovers": [
+    "legal",
+    "founder",
+    "finance",
+    "customer",
+    "privacy",
+    "individual"
+  ],
+  "commonFields": [
+    {
+      "name": "meta_title",
+      "required": true,
+      "approver": "marketing",
+      "kind": "structured"
+    },
+    {
+      "name": "meta_description",
+      "required": true,
+      "approver": "marketing",
+      "kind": "structured"
+    },
+    {
+      "name": "h1",
+      "required": true,
+      "approver": "marketing",
+      "kind": "editorial"
+    },
+    {
+      "name": "primary_cta",
+      "required": true,
+      "approver": "marketing",
+      "kind": "editorial"
+    },
+    {
+      "name": "owner",
+      "required": true,
+      "approver": "marketing",
+      "kind": "editorial"
+    },
+    {
+      "name": "last_reviewed",
+      "required": true,
+      "approver": "marketing",
+      "kind": "structured"
+    },
+    {
+      "name": "og_image",
+      "required": false,
+      "approver": "marketing",
+      "kind": "editorial"
+    }
+  ],
+  "templates": {
+    "T1": {
+      "name": "Audience home",
+      "schema": [
+        "WebPage"
+      ],
+      "rootSchema": [
+        "Organization",
+        "WebSite"
+      ],
+      "sections": [
+        "promise_line",
+        "how_it_works_steps",
+        "buying_motions",
+        "proof_logos",
+        "testimonials",
+        "sample_report_image",
+        "faq_items",
+        "cross_audience_link"
+      ],
+      "fields": [
+        {
+          "name": "promise_line",
+          "required": true,
+          "approver": "founder",
+          "kind": "editorial"
+        },
+        {
+          "name": "how_it_works_steps",
+          "required": true,
+          "approver": "product",
+          "kind": "product",
+          "minItems": 3,
+          "maxItems": 4
+        },
+        {
+          "name": "buying_motions",
+          "required": false,
+          "approver": "product",
+          "kind": "product",
+          "requiredFor": [
+            "buyer"
+          ]
+        },
+        {
+          "name": "proof_logos",
+          "required": false,
+          "approver": "customer",
+          "kind": "approval"
+        },
+        {
+          "name": "testimonials",
+          "required": false,
+          "approver": "customer",
+          "kind": "approval"
+        },
+        {
+          "name": "sample_report_image",
+          "required": false,
+          "approver": "product",
+          "kind": "product",
+          "placeholderDataOnly": true
+        },
+        {
+          "name": "faq_items",
+          "required": true,
+          "approver": "marketing",
+          "kind": "editorial",
+          "minItems": 3,
+          "maxItems": 5
+        },
+        {
+          "name": "cross_audience_link",
+          "required": true,
+          "approver": "marketing",
+          "kind": "editorial"
+        },
+        {
+          "name": "featured_jobs",
+          "required": false,
+          "approver": "privacy",
+          "kind": "structured",
+          "decision": "D10"
+        }
+      ]
+    },
+    "T2": {
+      "name": "About & trust",
+      "schema": [
+        "AboutPage"
+      ],
+      "sections": [
+        "company_description",
+        "legal_entity_name",
+        "registered_location",
+        "leadership",
+        "verification_process",
+        "report_concern_contact",
+        "former_names",
+        "contact_details"
+      ],
+      "fields": [
+        {
+          "name": "company_description",
+          "required": true,
+          "approver": "founder",
+          "kind": "editorial"
+        },
+        {
+          "name": "legal_entity_name",
+          "required": true,
+          "approver": "legal",
+          "kind": "approval"
+        },
+        {
+          "name": "registered_location",
+          "required": true,
+          "approver": "legal",
+          "kind": "approval"
+        },
+        {
+          "name": "office_locations",
+          "required": false,
+          "approver": "founder",
+          "kind": "approval"
+        },
+        {
+          "name": "leadership",
+          "required": true,
+          "approver": "individual",
+          "kind": "approval",
+          "minItems": 1
+        },
+        {
+          "name": "former_names",
+          "required": false,
+          "approver": "founder",
+          "kind": "approval",
+          "decision": "D7"
+        },
+        {
+          "name": "verification_process",
+          "required": true,
+          "approver": "product",
+          "kind": "product"
+        },
+        {
+          "name": "report_concern_contact",
+          "required": true,
+          "approver": "product",
+          "kind": "product"
+        },
+        {
+          "name": "contact_details",
+          "required": true,
+          "approver": "founder",
+          "kind": "approval"
+        },
+        {
+          "name": "review_site_links",
+          "required": false,
+          "approver": "marketing",
+          "kind": "editorial"
+        },
+        {
+          "name": "investors",
+          "required": false,
+          "approver": "founder",
+          "kind": "approval"
+        }
+      ]
+    },
+    "T3": {
+      "name": "Product & solution",
+      "schema": [
+        "WebPage"
+      ],
+      "variants": {
+        "product": {
+          "fields": [
+            {
+              "name": "related_products",
+              "required": true,
+              "approver": "marketing",
+              "kind": "structured"
+            }
+          ]
+        },
+        "service": {
+          "schema": [
+            "Service"
+          ],
+          "fields": [
+            {
+              "name": "purchase_model",
+              "required": true,
+              "approver": "founder",
+              "kind": "approval",
+              "decision": "D2"
+            },
+            {
+              "name": "consent_process",
+              "required": true,
+              "approver": "legal",
+              "kind": "approval"
+            },
+            {
+              "name": "turnaround_time",
+              "required": false,
+              "approver": "product",
+              "kind": "product"
+            },
+            {
+              "name": "market",
+              "required": true,
+              "approver": "founder",
+              "kind": "structured",
+              "decision": "D1"
+            }
+          ]
+        },
+        "role": {
+          "fields": [
+            {
+              "name": "role_name",
+              "required": true,
+              "approver": "marketing",
+              "kind": "structured"
+            },
+            {
+              "name": "role_task_or_checklist",
+              "required": true,
+              "approver": "product",
+              "kind": "product",
+              "decision": "D3"
+            },
+            {
+              "name": "task_time_allowed",
+              "required": true,
+              "approver": "product",
+              "kind": "product"
+            },
+            {
+              "name": "evaluation_criteria",
+              "required": true,
+              "approver": "product",
+              "kind": "product"
+            },
+            {
+              "name": "sourcing_description",
+              "required": true,
+              "approver": "product",
+              "kind": "product"
+            },
+            {
+              "name": "market",
+              "required": true,
+              "approver": "founder",
+              "kind": "structured",
+              "decision": "D1"
+            }
+          ]
+        },
+        "product:with-workflow": {
+          "fields": [
+            {
+              "name": "buying_motions",
+              "required": true,
+              "approver": "product",
+              "kind": "product"
+            }
+          ]
+        },
+        "product:ai-assisted": {
+          "fields": [
+            {
+              "name": "recording_and_ai_disclosure",
+              "required": true,
+              "approver": "legal",
+              "kind": "approval"
+            }
+          ]
+        },
+        "product:two-audience": {
+          "fields": [
+            {
+              "name": "secondary_audience_section",
+              "required": true,
+              "approver": "legal",
+              "kind": "approval"
+            }
+          ]
+        }
+      },
+      "sections": [
+        "one_line_definition",
+        "who_its_for",
+        "how_it_works_steps",
+        "deliverable_description",
+        "sample_output_image",
+        "limitations",
+        "data_and_consent_summary",
+        "faq_items"
+      ],
+      "fields": [
+        {
+          "name": "product_name",
+          "required": true,
+          "approver": "product",
+          "kind": "structured"
+        },
+        {
+          "name": "one_line_definition",
+          "required": true,
+          "approver": "product",
+          "kind": "editorial"
+        },
+        {
+          "name": "who_its_for",
+          "required": true,
+          "approver": "marketing",
+          "kind": "editorial"
+        },
+        {
+          "name": "how_it_works_steps",
+          "required": true,
+          "approver": "product",
+          "kind": "product",
+          "minItems": 2
+        },
+        {
+          "name": "deliverable_description",
+          "required": true,
+          "approver": "product",
+          "kind": "product"
+        },
+        {
+          "name": "sample_output_image",
+          "required": true,
+          "approver": "product",
+          "kind": "product",
+          "placeholderDataOnly": true
+        },
+        {
+          "name": "limitations",
+          "required": true,
+          "approver": "product",
+          "kind": "product"
+        },
+        {
+          "name": "data_and_consent_summary",
+          "required": true,
+          "approver": "legal",
+          "kind": "approval"
+        },
+        {
+          "name": "faq_items",
+          "required": true,
+          "approver": "marketing",
+          "kind": "editorial",
+          "minItems": 3
+        }
+      ]
+    },
+    "T4": {
+      "name": "Pricing",
+      "schema": [
+        "WebPage"
+      ],
+      "sections": [
+        "pricing_models",
+        "inclusions_per_model",
+        "currency_and_tax",
+        "contract_terms_faq"
+      ],
+      "fields": [
+        {
+          "name": "pricing_models",
+          "required": true,
+          "approver": "founder",
+          "kind": "approval",
+          "decision": "D9"
+        },
+        {
+          "name": "inclusions_per_model",
+          "required": true,
+          "approver": "product",
+          "kind": "product"
+        },
+        {
+          "name": "currency_and_tax",
+          "required": true,
+          "approver": "finance",
+          "kind": "approval",
+          "decision": "D1"
+        },
+        {
+          "name": "prices_valid_from",
+          "required": true,
+          "approver": "finance",
+          "kind": "structured"
+        },
+        {
+          "name": "contract_terms_faq",
+          "required": true,
+          "approver": "legal",
+          "kind": "approval"
+        },
+        {
+          "name": "enterprise_contact",
+          "required": false,
+          "approver": "marketing",
+          "kind": "editorial"
+        }
+      ]
+    },
+    "T5": {
+      "name": "Comparison",
+      "schema": [
+        "Article"
+      ],
+      "sections": [
+        "competitor_summary",
+        "reasons_to_switch",
+        "alternatives_list",
+        "own_fit_and_limits",
+        "comparison_table_rows",
+        "disclaimer"
+      ],
+      "fields": [
+        {
+          "name": "competitor_name",
+          "required": true,
+          "approver": "marketing",
+          "kind": "structured"
+        },
+        {
+          "name": "competitor_summary",
+          "required": true,
+          "approver": "legal",
+          "kind": "approval",
+          "decision": "D11"
+        },
+        {
+          "name": "reasons_to_switch",
+          "required": true,
+          "approver": "legal",
+          "kind": "approval",
+          "decision": "D11",
+          "sourcedItems": true
+        },
+        {
+          "name": "alternatives_list",
+          "required": true,
+          "approver": "legal",
+          "kind": "approval",
+          "decision": "D11",
+          "minItems": 3,
+          "sourcedItems": true
+        },
+        {
+          "name": "comparison_table_rows",
+          "required": true,
+          "approver": "legal",
+          "kind": "approval",
+          "decision": "D11",
+          "sourcedItems": true
+        },
+        {
+          "name": "own_fit_and_limits",
+          "required": true,
+          "approver": "product",
+          "kind": "product"
+        },
+        {
+          "name": "disclaimer",
+          "required": true,
+          "approver": "legal",
+          "kind": "approval",
+          "decision": "D11"
+        },
+        {
+          "name": "author",
+          "required": true,
+          "approver": "individual",
+          "kind": "structured"
+        },
+        {
+          "name": "published_date",
+          "required": true,
+          "approver": "marketing",
+          "kind": "structured"
+        }
+      ]
+    },
+    "T6": {
+      "name": "Guide",
+      "schema": [
+        "Article"
+      ],
+      "sections": [
+        "direct_answer",
+        "original_insight",
+        "steps_or_framework",
+        "common_mistakes",
+        "product_bridge",
+        "sources"
+      ],
+      "fields": [
+        {
+          "name": "direct_answer",
+          "required": true,
+          "approver": "marketing",
+          "kind": "editorial",
+          "maxWords": 100
+        },
+        {
+          "name": "original_insight",
+          "required": true,
+          "approver": "founder",
+          "kind": "editorial"
+        },
+        {
+          "name": "proprietary_data",
+          "required": false,
+          "approver": "privacy",
+          "kind": "approval",
+          "aggregatedOnly": true
+        },
+        {
+          "name": "steps_or_framework",
+          "required": true,
+          "approver": "marketing",
+          "kind": "editorial"
+        },
+        {
+          "name": "common_mistakes",
+          "required": true,
+          "approver": "marketing",
+          "kind": "editorial"
+        },
+        {
+          "name": "product_bridge",
+          "required": true,
+          "approver": "marketing",
+          "kind": "editorial"
+        },
+        {
+          "name": "author",
+          "required": true,
+          "approver": "individual",
+          "kind": "structured"
+        },
+        {
+          "name": "sources",
+          "required": true,
+          "approver": "marketing",
+          "kind": "editorial",
+          "sourcedItems": true
+        },
+        {
+          "name": "published_date",
+          "required": true,
+          "approver": "marketing",
+          "kind": "structured"
+        },
+        {
+          "name": "market_emphasis",
+          "required": true,
+          "approver": "founder",
+          "kind": "structured",
+          "decision": "D1"
+        }
+      ]
+    },
+    "T7": {
+      "name": "Existing listings (system-generated pages)",
+      "schema": [
+        "JobPosting"
+      ],
+      "existingSystem": true,
+      "sections": [],
+      "fields": []
+    }
+  },
+  "pageVariants": {
+    "P04": "product:with-workflow",
+    "P05": "product:ai-assisted",
+    "P06": "product:two-audience",
+    "P10": "service",
+    "P11": "role"
+  }
+}

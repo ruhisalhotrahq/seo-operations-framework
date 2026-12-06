@@ -1,0 +1,35 @@
+{
+  "_readme": "One URL tracked in Google visibility (collection: urls). Status comes ONLY from Search Console with a date. Status: Reusable template.",
+  "id": "{{U-NUMBER}}",
+  "pageId": "{{PAGE_ID}}",
+  "url": "https://{{DOMAIN}}{{PATH}}",
+  "expected": "index | noindex",
+  "published": "Yes | No",
+  "http": "",
+  "robots": "",
+  "meta": "",
+  "canonical": "",
+  "sitemap": "",
+  "links": "",
+  "gscInspection": "",
+  "googleStatus": "Not checked",
+  "reason": "",
+  "liveTest": "",
+  "fix": "",
+  "attention": "No",
+  "owner": "SEO lead",
+  "evidence": "",
+  "inspections": [
+    {
+      "status": "Indexed | Not indexed | Excluded intentionally | Blocked by robots | Noindex detected | Crawled, not indexed | Discovered, not indexed | Canonical / duplicate issue | HTTP / redirect issue | Not checked | GSC access unavailable",
+      "source": "GSC URL Inspection (manual check) | GSC Page indexing export (dated file) | GSC integration (future)",
+      "date": "{{YYYY-MM-DD}}",
+      "lastCrawl": "",
+      "canonical": "",
+      "note": "Never a site: search",
+      "by": "",
+      "at": ""
+    }
+  ],
+  "lastChecked": ""
+}

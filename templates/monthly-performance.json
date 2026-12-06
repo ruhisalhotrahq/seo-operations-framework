@@ -1,0 +1,20 @@
+{
+  "_readme": "One monthly performance record (collection: perf). Search Console and GA4 numbers go in SEPARATE records and are never added together. Status: Reusable template.",
+  "id": "{{M-NUMBER}}",
+  "periodStart": "{{YYYY-MM-DD}}",
+  "periodEnd": "{{YYYY-MM-DD}}",
+  "surface": "Google Search (GSC) | Google generative AI features (GSC report) | Organic sessions (GA4) | Third-party AI referrals (GA4) | Conversions (product analytics / CRM)",
+  "domain": "{{DOMAIN}}",
+  "audience": "{{AUDIENCE_OR_Both}}",
+  "country": "All",
+  "device": "All",
+  "page": "",
+  "query": "",
+  "clicks": null,
+  "impressions": null,
+  "position": null,
+  "sessions": null,
+  "engaged": null,
+  "conversions": null,
+  "coverage": "{{WHERE_THE_NUMBERS_CAME_FROM}}"
+}

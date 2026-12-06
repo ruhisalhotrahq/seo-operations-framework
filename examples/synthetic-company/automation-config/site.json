@@ -1,0 +1,65 @@
+{
+  "_note": "FICTIONAL example company. Values marked with a 'decision' are not used for release until that decision is recorded in decisions.json.",
+  "origin": "https://kettlewick.example",
+  "trailingSlash": false,
+  "brand": {
+    "companyName": {
+      "value": "Kettlewick",
+      "evidence": "Synthetic example"
+    },
+    "legalName": {
+      "value": "Kettlewick Example Ltd (fictional)",
+      "evidence": "Synthetic example",
+      "approved_by": null
+    },
+    "titleSuffix": {
+      "value": null,
+      "decision": "D7",
+      "evidence": "Synthetic: two product names in use, lead name undecided"
+    },
+    "ogSiteName": {
+      "value": null,
+      "decision": "D7"
+    },
+    "alternateNames": {
+      "value": null,
+      "decision": "D7"
+    },
+    "logoUrl": {
+      "value": null,
+      "approved_by": null
+    },
+    "sameAs": {
+      "value": null,
+      "approved_by": null
+    }
+  },
+  "titleSeparator": " | ",
+  "editorialGuidance": {
+    "_note": "Guidance, not Google rules: outside these ranges is a warning, never an error.",
+    "titleChars": [
+      30,
+      60
+    ],
+    "descriptionChars": [
+      70,
+      160
+    ]
+  },
+  "queryParams": {
+    "/jobs": [
+      "page"
+    ]
+  },
+  "defaultRobots": "index, follow",
+  "currentRobotsTxt": {
+    "_note": "Live robots.txt as recorded in the audit. Blocked routes keep these lines until engineering verifies them.",
+    "disallow": [
+      "/technician",
+      "/owner",
+      "/api",
+      "/book",
+      "/job-reports"
+    ]
+  }
+}

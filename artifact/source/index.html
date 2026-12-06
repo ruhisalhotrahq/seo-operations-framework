@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEO Control Centre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm operations desk — plain words, one next step at a time.
+   IDEA: a harbour pilot's chart table: deep-sea ground, every page a vessel moving along one charted channel.
+   PICTURE: the lifecycle channel — 12 buoys on one line, the page's position lit.
+   COLOUR and TYPE: deep sea #0a2540, sky #8fd3ff, white, signal pink #ff5c8a for blockers; Hanken Grotesk 300 large + 400/600.
+   LAYOUT: top bar with six sections; home = status strip, one large next action, short prioritised list. */
+:root{color-scheme:dark;--bg:#0a2540;--panel:#0f3157;--raise:#15406f;--line:#24507f;--ink:#ffffff;--soft:#b9cde3;--mute:#8aa6c4;--sky:#8fd3ff;--pink:#ff5c8a;--ok:#7be0b0;--amber:#ffd27a}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance}h1{font-weight:300;font-size:clamp(30px,4vw,46px)}h2{font-weight:600;font-size:22px}h3{font-weight:600;font-size:17px}
+a{color:var(--sky)}button,select,input,textarea{font:inherit;font-size:16px;color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{position:sticky;top:0;z-index:20;background:rgba(10,37,64,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+.topin{max-width:1240px;margin:0 auto;padding:10px max(3vw,14px);display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:.2px;margin-right:auto;display:flex;gap:10px;align-items:center}
+@media(max-width:600px){#site{display:none}}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--sky);box-shadow:0 0 0 4px rgba(143,211,255,.18);display:inline-block}
+.nav{display:flex;gap:4px;overflow-x:auto;width:100%;padding-bottom:2px}
+.nav a{flex:none;text-decoration:none;color:var(--soft);padding:9px 14px;border-radius:999px;font-weight:600;font-size:15px;min-height:40px;display:flex;align-items:center;gap:6px}
+.nav a[aria-current=page]{background:var(--sky);color:#0a2540}
+.nav b{font-size:12px;background:var(--pink);color:#fff;border-radius:999px;padding:0 7px;line-height:18px}
+.tbtn{background:transparent;border:1px solid var(--line);border-radius:10px;padding:8px 12px;color:var(--soft);cursor:pointer;min-height:40px}
+.tbtn:hover{border-color:var(--sky);color:var(--ink)}
+main{max-width:1240px;margin:0 auto;padding:22px max(3vw,14px) 80px}
+.banner{border-radius:12px;padding:12px 16px;margin-bottom:16px;background:var(--raise);border-left:4px solid var(--amber);color:var(--soft)}
+.banner b{color:var(--ink)}
+</style>
+<header class="top"><div class="topin">
+  <div class="brand"><i></i>SEO Control Centre <span id="site" style="color:var(--mute);font-weight:400;font-size:14px"></span></div>
+  <button class="tbtn" data-act="drawer" data-k="history">History</button>
+  <button class="tbtn" data-act="drawer" data-k="data">Data &amp; access</button>
+  <nav class="nav" id="nav">
+    <a href="#home">Home</a><a href="#tasks">My tasks</a><a href="#pages">Content pages</a><a href="#approvals">Approvals &amp; questions</a><a href="#visibility">Google visibility</a><a href="#performance">Performance &amp; keywords</a>
+  </nav>
+</div></header>
+<style>
+.grid{display:grid;gap:14px}.g4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}.g2{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card.click{cursor:pointer}.card.click:hover{border-color:var(--sky)}
+.stat{display:flex;flex-direction:column;gap:6px}.stat .n{font-size:clamp(34px,4vw,48px);font-weight:300;line-height:1}.stat .l{color:var(--soft);font-weight:600}
+.muted{color:var(--mute)}.soft{color:var(--soft)}.small{font-size:14px}.tiny{font-size:13px}
+.chip{display:inline-flex;align-items:center;gap:5px;border-radius:999px;padding:2px 10px;font-size:13px;font-weight:600;background:var(--raise);color:var(--soft);white-space:nowrap}
+.chip.pink{background:rgba(255,92,138,.18);color:#ffb3c7}.chip.sky{background:rgba(143,211,255,.16);color:var(--sky)}.chip.ok{background:rgba(123,224,176,.16);color:var(--ok)}.chip.amber{background:rgba(255,210,122,.15);color:var(--amber)}
+.block{color:#ffb3c7;font-size:14px}.block::before{content:"Blocked by: ";font-weight:700}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.sp{justify-content:space-between}
+.btn{background:var(--sky);color:#0a2540;border:0;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+.btn.ghost{background:transparent;color:var(--sky);border:1px solid var(--sky)}.btn.warn{background:var(--pink);color:#fff}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.sec{margin:28px 0 12px;display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
+.hero{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px;margin:12px 0 18px}
+.next{background:linear-gradient(135deg,#123d6b,#0f3157);border:1px solid var(--sky);border-radius:18px;padding:22px}
+.next .k{color:var(--sky);font-weight:700;font-size:14px}.next h2{font-size:clamp(22px,2.6vw,30px);font-weight:600;margin:8px 0 10px}
+.list{display:flex;flex-direction:column;gap:10px}
+.item{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.item summary{cursor:pointer;list-style:none}.item summary::-webkit-details-marker{display:none}
+.item[open]{border-color:var(--sky)}
+dl.kv{display:grid;grid-template-columns:minmax(120px,190px) minmax(0,1fr);gap:6px 14px;margin:12px 0 0;font-size:14px}dl.kv dt{color:var(--mute)}dl.kv dd{margin:0;overflow-wrap:anywhere}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 14px}
+.filters button{background:var(--panel);border:1px solid var(--line);color:var(--soft);border-radius:999px;padding:7px 14px;cursor:pointer;min-height:40px;font-weight:600}
+.filters button[aria-pressed=true]{background:var(--sky);color:#0a2540;border-color:var(--sky)}
+input,select,textarea{background:#0b2a4a;border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
+input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
+label{display:block;font-size:14px;color:var(--soft);margin:10px 0 4px;font-weight:600}
+@media(max-width:760px){.hero{grid-template-columns:1fr}dl.kv{grid-template-columns:1fr}}
+</style>
+<main id="main"><p class="muted">Loading the SEO Control Centre…</p></main>
+<style>
+.channel{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));margin:18px 0 8px}
+.channel::before{content:"";position:absolute;left:4%;right:4%;top:11px;height:3px;background:var(--line);border-radius:2px}
+.buoy{position:relative;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font-size:12px;color:var(--mute);padding:0 2px}
+.buoy i{width:22px;height:22px;border-radius:50%;background:var(--panel);border:3px solid var(--line);display:block;z-index:1}
+.buoy.done i{background:var(--sky);border-color:var(--sky)}.buoy.now i{background:var(--pink);border-color:#ffd0dc;box-shadow:0 0 0 6px rgba(255,92,138,.25)}.buoy.now{color:var(--ink);font-weight:700}
+@media(max-width:700px){.channel{grid-template-columns:repeat(6,minmax(0,1fr));row-gap:14px}.channel::before{display:none}}
+.overlay{position:fixed;inset:0;background:rgba(3,14,28,.7);z-index:40;display:flex;justify-content:flex-end}
+.panel{background:var(--bg);width:min(920px,100%);height:100%;overflow-y:auto;border-left:1px solid var(--line);padding:20px max(3vw,16px) 60px}
+.modalwrap{position:fixed;inset:0;background:rgba(3,14,28,.75);z-index:60;display:flex;align-items:center;justify-content:center;padding:16px}
+.modal{background:var(--panel);border:1px solid var(--sky);border-radius:16px;padding:20px;width:min(560px,100%);max-height:92vh;overflow-y:auto}
+.err{color:#ffb3c7;font-size:14px;margin-top:8px}
+.gate{border-radius:12px;padding:14px;background:rgba(255,92,138,.08);border:1px solid rgba(255,92,138,.4)}.gate.open{background:rgba(143,211,255,.08);border-color:var(--sky)}
+.gate ul{margin:8px 0 0;padding-left:18px;font-size:14px;color:var(--soft)}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--mute);font-weight:600}
+td.num,th.num{text-align:right;white-space:nowrap}.scroll{overflow-x:auto}
+pre.draft{white-space:pre-wrap;background:#0b2a4a;border:1px solid var(--line);border-radius:10px;padding:14px;font:15px/1.55 "Hanken Grotesk",sans-serif}
+.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--sky);color:#0a2540;font-weight:700;padding:10px 18px;border-radius:999px;z-index:80}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.stack td:empty{display:none}}
+</style>
+<div id="layer"></div>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "_note": "Synthetic privacy rules. Sources listed here can never feed a page.",
+  "allowedEmailDomains": [
+    "kettlewick.example"
+  ],
+  "forbiddenSources": [
+    "profiles.kettlewick.example",
+    "technician-profile",
+    "internal-crm",
+    "partner-data-feed"
+  ],
+  "forbiddenKeys": [
+    "partner_enrichment",
+    "social_profile_data"
+  ],
+  "profileUrlPatterns": [
+    "profiles\\.kettlewick\\.example\\/[a-z0-9_-]+"
+  ]
+}

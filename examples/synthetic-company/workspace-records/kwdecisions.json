@@ -1,0 +1,14 @@
+[
+ {
+  "id": "B002~KW101",
+  "batch": "B002",
+  "kw": "KW101",
+  "keyword": "job report app for appliance repair",
+  "decision": "Approved",
+  "action": "Update existing page",
+  "page": "P06",
+  "reason": "Add a short section on using job reports on a phone",
+  "at": "2026-12-03T10:00:00Z",
+  "by": "SEO lead (fictional)"
+ }
+]

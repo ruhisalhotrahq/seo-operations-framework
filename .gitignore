@@ -1,0 +1,32 @@
+# Company data never belongs here
+workspace.json
+!examples/synthetic-company/workspace.json
+*-backup*.json
+backups/
+exports/
+private/
+company-config/
+**/automation-output/
+automation/out/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+client_secret*.json
+
+# Analytics exports and screenshots
+*.csv.gz
+gsc-export*
+ga4-export*
+*.png
+*.jpg
+*.jpeg
+
+# Tooling
+node_modules/
+__pycache__/
+.DS_Store

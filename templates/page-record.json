@@ -1,0 +1,131 @@
+{
+  "id": "{{PAGE_ID}}",
+  "name": "{{PAGE_NAME}}",
+  "url": "{{PROPOSED_PATH}}",
+  "existingUrl": "",
+  "origin": "New proposed page",
+  "template": "",
+  "audience": "",
+  "market": "",
+  "purpose": "",
+  "objective": "",
+  "searchObjective": "",
+  "keyword": "",
+  "cluster": "",
+  "intent": "",
+  "kwSource": "",
+  "volume": "",
+  "difficulty": "",
+  "serp": "",
+  "overlap": "",
+  "originalRequired": "",
+  "infoRequired": "",
+  "infoOwner": "",
+  "owner": "SEO lead",
+  "p4status": "",
+  "p5gate": "",
+  "stage": "Opportunity identified",
+  "deps": [],
+  "approvals": {
+    "opportunity": {
+      "status": "Not requested",
+      "by": "",
+      "date": "",
+      "note": ""
+    },
+    "brief": {
+      "status": "Not requested",
+      "by": "",
+      "date": "",
+      "note": ""
+    },
+    "product": {
+      "status": "Not requested",
+      "by": "",
+      "date": "",
+      "note": ""
+    },
+    "legal": {
+      "status": "Not requested",
+      "by": "",
+      "date": "",
+      "note": ""
+    },
+    "founder": {
+      "status": "Not requested",
+      "by": "",
+      "date": "",
+      "note": ""
+    },
+    "seo": {
+      "status": "Not requested",
+      "by": "",
+      "date": "",
+      "note": ""
+    },
+    "publishing": {
+      "status": "Not requested",
+      "by": "",
+      "date": "",
+      "note": ""
+    }
+  },
+  "generationStatus": "",
+  "draftLocation": "",
+  "reviewStatus": "",
+  "techQA": {
+    "status": "Not run",
+    "by": "",
+    "date": ""
+  },
+  "staging": "",
+  "publication": {
+    "liveUrl": "",
+    "date": "",
+    "verifiedOn": "",
+    "verifiedBy": "",
+    "httpStatus": ""
+  },
+  "indexation": "Not published",
+  "lastPerf": "",
+  "next": "",
+  "blocker": "",
+  "info": [
+    {
+      "field": "{{FIELD_NAME}}",
+      "required": true,
+      "state": "Missing",
+      "evidenceStatus": "MISSING",
+      "value": "",
+      "source": "",
+      "from": "{{WHO_TO_ASK}}",
+      "approver": "{{APPROVER_ROLE}}",
+      "highRisk": false,
+      "decision": "",
+      "note": "",
+      "approvedBy": "",
+      "approvedOn": ""
+    }
+  ],
+  "originality": {
+    "author": "",
+    "ai": "",
+    "companyInputs": "",
+    "firstHand": "",
+    "type": "None identified yet",
+    "insight": "",
+    "insightNote": "",
+    "sources": "",
+    "factsChecked": "",
+    "claimsNeedingApproval": "",
+    "examples": "",
+    "dupRisk": "",
+    "claimRisk": "",
+    "reviewer": "",
+    "reviewDate": ""
+  },
+  "checklist": null,
+  "draft": null,
+  "notes": [],
+  "_readme": "One content page in the Control Centre (collection: pages). Status: Reusable template. Stages and approval statuses are listed in artifact/data-model/data-model.md."
+}

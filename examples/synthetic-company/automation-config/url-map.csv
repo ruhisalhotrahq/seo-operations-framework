@@ -1,0 +1,31 @@
+page_id,page_name,recommended_url,existing_url,template_id,indexable,primary_keyword_id,architecture_category,page_purpose,audience,currently_live,depends_on_decisions
+P01,Home (shop owners),/,/,T1,Yes,K01,B · Business & brand,Explain the offer to shop owners; main brand landing,Shop owners,yes,D7
+P02,About Kettlewick,/about,None (redirects to /),T2,Yes,K02,A · Search-led,Answer who runs the company and how to raise a concern,Shop owners and technicians,no,D7
+P03,For technicians,/for-technicians,/?for=technicians,T1,Yes,,A · Search-led + B,Explain the technician offer; drive sign-up,Technicians,no,D8
+P04,Scheduler,/product/scheduler,None,T3,Yes,K04,B · Business,Explain the scheduling product,Shop owners,no,D1
+P05,Dispatch assistant,/product/dispatch-assistant,None,T3,Yes,K05,B · Business,"Explain the AI dispatch assistant, its limits and data handling",Shop owners,no,D1
+P06,Job reports,/product/job-reports,"/job-reports (blocked, 404)",T3,Yes,K06,B · Business,Explain digital job reports to owners and technicians,Shop owners and technicians,no,D7
+P07,Pricing,/pricing,None (redirects to /),T4,Yes (when published),,B · Business,Show pricing models,Shop owners,no,"D9, D1"
+P08,Repair-shop scheduling guide,/guides/repair-shop-scheduling,None,T6,Yes,K08,A · Search-led,Guide to scheduling for small repair shops,Shop owners,no,D1
+P09,RivalOne alternatives,/compare/rivalone-alternatives,None,T5,Yes,K09,A · Search-led,Honest shortlist of alternatives to a fictional competitor,Shop owners,no,"D11, D1"
+P09b,RivalTwo alternatives,/compare/rivaltwo-alternatives,None,T5,Yes (if built),K10,C · Conditional,As P09 for a second fictional competitor,Shop owners,no,"D1, D11, MEASURE-K10"
+P10,Maintenance plans,/maintenance-plans,None,T3-service,Yes (if built),K11,C · Conditional,Explain maintenance plans as a service,Shop owners,no,"D2, D1"
+P11,Appliance technicians,/trades/appliance-technicians,None,T3-role,Yes (if built),K12,C · Conditional,How shops find and check appliance technicians,Shop owners,no,"D3, D1"
+P12,Field-service software guide,/guides/field-service-software,None,T6,Yes (if built),K13,C · Conditional,Category guide,Shop owners,no,D1
+P13,Job board,/jobs,/jobs,T7,Yes (canonical /jobs),,X · Existing,Browse open technician jobs,Technicians,yes,
+P14,Job detail,/jobs/{job-id},/jobs/{uuid},T7,Conditional: gate,,X · Existing,One job,Technicians,yes,"D10, D5, ACCESS-JOBDATA"
+P15,Companies directory,/companies,/companies,T7,No (until D10),,X · Existing,Browse hiring shops,Technicians,yes,D10
+P16,Company detail,/companies/{company-id},/companies/{uuid},T7,No (until D10),,X · Existing,One shop,Technicians,yes,D10
+P17,Privacy policy,/privacy,/privacy,—,Yes,,X · Existing,Legal,All,yes,
+P18,Terms,/terms,/terms,—,Yes,,X · Existing,Legal,All,yes,
+R01,Owner landing (legacy),/ (via 301),/owner,—,No,,Route,—,—,yes,D6
+R02,Owner sign-up (app),/owner/signup,/owner/signup,—,No,,Route,—,—,yes,D6
+R03,Technician app entry,/technician,/technician,—,No,,Route,—,—,yes,ENG-VERIFY-TECHNICIAN
+R04,Technician homepage variant,/for-technicians (via 301),/?for=technicians,—,No,,Route,—,—,yes,D8
+R05,Homepage role variant,/for-technicians (via 301),/?role=technician,—,No,,Route,—,—,yes,D8
+R06,Old job-reports route,/product/job-reports (via 301),/job-reports,—,No,,Route,—,—,no,ENG-VERIFY-JOBREPORTS
+R07,Booking route (app),/book,/book,—,No,,Route,—,—,yes,ENG-VERIFY-BOOK
+R08,Unknown paths,404 / 410,Catch-all 3xx → /,—,No,,Route,—,—,no,"SP4, ACCESS-SOURCE"
+R09,Blog path,404,/blog (3xx → /),—,No,,Route,—,—,no,"SP4, ACCESS-SOURCE"
+R10,Company 'busy' fallback,503 + Retry-After,/companies/busy?id=…,—,No,,Route,—,—,no,ACCESS-INFRA
+R11,Technician profiles (separate domain),profiles.kettlewick.example/{handle},profiles.kettlewick.example/{handle},—,No,,Route,—,—,no,D10

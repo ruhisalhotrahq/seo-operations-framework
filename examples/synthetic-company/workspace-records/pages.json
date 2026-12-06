@@ -1,0 +1,3054 @@
+[
+ {
+  "id": "P01",
+  "name": "Home (shop owners)",
+  "url": "/",
+  "existingUrl": "/",
+  "origin": "Existing live page",
+  "template": "T1",
+  "audience": "Shop owners",
+  "market": "Market A",
+  "purpose": "Explain the offer to shop owners; main brand landing",
+  "objective": "",
+  "searchObjective": "",
+  "keyword": "kettlewick",
+  "cluster": "C01",
+  "intent": "Commercial",
+  "kwSource": "Batch B001 (invented numbers)",
+  "volume": "320",
+  "difficulty": "",
+  "serp": "",
+  "overlap": "None found",
+  "originalRequired": "No",
+  "infoRequired": "",
+  "infoOwner": "",
+  "owner": "SEO lead",
+  "p4status": "approved",
+  "p5gate": "Not a release candidate yet",
+  "stage": "Published",
+  "deps": [
+   "D7"
+  ],
+  "approvals": {
+   "opportunity": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "brief": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "product": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "legal": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "founder": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "seo": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "publishing": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   }
+  },
+  "generationStatus": "Existing page – not generated here",
+  "draftLocation": "",
+  "reviewStatus": "",
+  "techQA": {
+   "status": "Not run",
+   "by": "",
+   "date": ""
+  },
+  "staging": "",
+  "publication": {
+   "liveUrl": "https://kettlewick.example/",
+   "date": "",
+   "verifiedOn": "2026-09-08",
+   "verifiedBy": "SEO lead",
+   "httpStatus": "200"
+  },
+  "indexation": "See Google visibility",
+  "lastPerf": "",
+  "next": "Keep under monitoring",
+  "blocker": "—",
+  "info": [],
+  "originality": {
+   "author": "Not named yet",
+   "ai": "",
+   "companyInputs": "",
+   "firstHand": "",
+   "type": "None identified yet",
+   "insight": "",
+   "insightNote": "",
+   "sources": "",
+   "factsChecked": "",
+   "claimsNeedingApproval": "",
+   "examples": "",
+   "dupRisk": "",
+   "claimRisk": "",
+   "reviewer": "",
+   "reviewDate": ""
+  },
+  "checklist": null,
+  "draft": null,
+  "notes": []
+ },
+ {
+  "id": "P02",
+  "name": "About Kettlewick",
+  "url": "/about",
+  "existingUrl": "None (redirects to /)",
+  "origin": "New proposed page",
+  "template": "T2",
+  "audience": "Shop owners and technicians",
+  "market": "Market A",
+  "purpose": "Answer who runs the company and how to raise a concern",
+  "objective": "",
+  "searchObjective": "",
+  "keyword": "kettlewick company",
+  "cluster": "C02",
+  "intent": "Commercial",
+  "kwSource": "Batch B001 (invented numbers)",
+  "volume": "90",
+  "difficulty": "",
+  "serp": "",
+  "overlap": "None found",
+  "originalRequired": "Yes",
+  "infoRequired": "",
+  "infoOwner": "",
+  "owner": "SEO lead",
+  "p4status": "approved",
+  "p5gate": "Not a release candidate yet",
+  "stage": "Opportunity approval",
+  "deps": [
+   "D7"
+  ],
+  "approvals": {
+   "opportunity": {
+    "status": "Requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "brief": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "product": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "legal": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "founder": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "seo": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "publishing": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   }
+  },
+  "generationStatus": "Not started",
+  "draftLocation": "",
+  "reviewStatus": "",
+  "techQA": {
+   "status": "Not run",
+   "by": "",
+   "date": ""
+  },
+  "staging": "",
+  "publication": {
+   "liveUrl": "",
+   "date": "",
+   "verifiedOn": "",
+   "verifiedBy": "",
+   "httpStatus": ""
+  },
+  "indexation": "Not published",
+  "lastPerf": "",
+  "next": "Founder to approve the opportunity",
+  "blocker": "—",
+  "info": [
+   {
+    "field": "company_description",
+    "required": true,
+    "state": "Available (unapproved)",
+    "evidenceStatus": "PUBLIC_CLAIM",
+    "value": "Scheduling software for appliance-repair shops.",
+    "source": "Homepage (public)",
+    "from": "Founder",
+    "approver": "founder",
+    "highRisk": true,
+    "decision": "",
+    "note": "",
+    "approvedBy": "",
+    "approvedOn": ""
+   },
+   {
+    "field": "legal_entity_name",
+    "required": true,
+    "state": "Missing",
+    "evidenceStatus": "MISSING",
+    "value": "",
+    "source": "",
+    "from": "Legal",
+    "approver": "legal",
+    "highRisk": true,
+    "decision": "",
+    "note": "",
+    "approvedBy": "",
+    "approvedOn": ""
+   },
+   {
+    "field": "verification_process",
+    "required": true,
+    "state": "Missing",
+    "evidenceStatus": "MISSING",
+    "value": "",
+    "source": "",
+    "from": "Product",
+    "approver": "product",
+    "highRisk": false,
+    "decision": "",
+    "note": "",
+    "approvedBy": "",
+    "approvedOn": ""
+   }
+  ],
+  "originality": {
+   "author": "Not named yet",
+   "ai": "",
+   "companyInputs": "",
+   "firstHand": "",
+   "type": "None identified yet",
+   "insight": "",
+   "insightNote": "",
+   "sources": "",
+   "factsChecked": "",
+   "claimsNeedingApproval": "",
+   "examples": "",
+   "dupRisk": "",
+   "claimRisk": "",
+   "reviewer": "",
+   "reviewDate": ""
+  },
+  "checklist": null,
+  "draft": null,
+  "notes": []
+ },
+ {
+  "id": "P03",
+  "name": "For technicians",
+  "url": "/for-technicians",
+  "existingUrl": "/?for=technicians",
+  "origin": "New proposed page",
+  "template": "T1",
+  "audience": "Technicians",
+  "market": "",
+  "purpose": "Explain the technician offer; drive sign-up",
+  "objective": "",
+  "searchObjective": "",
+  "keyword": "",
+  "cluster": "",
+  "intent": "",
+  "kwSource": "",
+  "volume": "",
+  "difficulty": "",
+  "serp": "",
+  "overlap": "None found",
+  "originalRequired": "Yes",
+  "infoRequired": "",
+  "infoOwner": "",
+  "owner": "SEO lead",
+  "p4status": "conditional",
+  "p5gate": "Not a release candidate yet",
+  "stage": "Opportunity identified",
+  "deps": [
+   "D8"
+  ],
+  "approvals": {
+   "opportunity": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "brief": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "product": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "legal": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "founder": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "seo": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "publishing": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   }
+  },
+  "generationStatus": "Not started",
+  "draftLocation": "",
+  "reviewStatus": "",
+  "techQA": {
+   "status": "Not run",
+   "by": "",
+   "date": ""
+  },
+  "staging": "",
+  "publication": {
+   "liveUrl": "",
+   "date": "",
+   "verifiedOn": "",
+   "verifiedBy": "",
+   "httpStatus": ""
+  },
+  "indexation": "Not published",
+  "lastPerf": "",
+  "next": "Wait for D8 (address)",
+  "blocker": "D8",
+  "info": [],
+  "originality": {
+   "author": "Not named yet",
+   "ai": "",
+   "companyInputs": "",
+   "firstHand": "",
+   "type": "None identified yet",
+   "insight": "",
+   "insightNote": "",
+   "sources": "",
+   "factsChecked": "",
+   "claimsNeedingApproval": "",
+   "examples": "",
+   "dupRisk": "",
+   "claimRisk": "",
+   "reviewer": "",
+   "reviewDate": ""
+  },
+  "checklist": null,
+  "draft": null,
+  "notes": []
+ },
+ {
+  "id": "P04",
+  "name": "Scheduler",
+  "url": "/product/scheduler",
+  "existingUrl": "None",
+  "origin": "New proposed page",
+  "template": "T3",
+  "audience": "Shop owners",
+  "market": "Market A",
+  "purpose": "Explain the scheduling product",
+  "objective": "",
+  "searchObjective": "",
+  "keyword": "repair shop scheduling software",
+  "cluster": "C03",
+  "intent": "Commercial",
+  "kwSource": "Batch B001 (invented numbers)",
+  "volume": "210",
+  "difficulty": "",
+  "serp": "",
+  "overlap": "None found",
+  "originalRequired": "Yes",
+  "infoRequired": "",
+  "infoOwner": "",
+  "owner": "SEO lead",
+  "p4status": "approved",
+  "p5gate": "Not a release candidate yet",
+  "stage": "Information collection",
+  "deps": [
+   "D1"
+  ],
+  "approvals": {
+   "opportunity": {
+    "status": "Approved",
+    "by": "Founder",
+    "date": "2026-10-06",
+    "note": "Core product page"
+   },
+   "brief": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "product": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "legal": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "founder": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "seo": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "publishing": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   }
+  },
+  "generationStatus": "Not started",
+  "draftLocation": "",
+  "reviewStatus": "",
+  "techQA": {
+   "status": "Not run",
+   "by": "",
+   "date": ""
+  },
+  "staging": "",
+  "publication": {
+   "liveUrl": "",
+   "date": "",
+   "verifiedOn": "",
+   "verifiedBy": "",
+   "httpStatus": ""
+  },
+  "indexation": "Not published",
+  "lastPerf": "",
+  "next": "Collect the missing product facts",
+  "blocker": "Missing information; D1 open",
+  "info": [
+   {
+    "field": "product_name",
+    "required": true,
+    "state": "Approved",
+    "evidenceStatus": "APPROVED",
+    "value": "Scheduler",
+    "source": "Product sheet (fictional)",
+    "from": "Product",
+    "approver": "product",
+    "highRisk": false,
+    "decision": "",
+    "note": "",
+    "approvedBy": "Product lead",
+    "approvedOn": "2026-10-08"
+   },
+   {
+    "field": "one_line_definition",
+    "required": true,
+    "state": "Available (unapproved)",
+    "evidenceStatus": "PUBLIC_CLAIM",
+    "value": "A booking board that assigns repair visits to technicians.",
+    "source": "Homepage (public)",
+    "from": "Product",
+    "approver": "product",
+    "highRisk": false,
+    "decision": "",
+    "note": "",
+    "approvedBy": "",
+    "approvedOn": ""
+   },
+   {
+    "field": "how_it_works_steps",
+    "required": true,
+    "state": "Available (unapproved)",
+    "evidenceStatus": "PUBLIC_CLAIM",
+    "value": "Add the visit; assign a technician; confirm with the customer.",
+    "source": "Product demo notes (fictional)",
+    "from": "Product",
+    "approver": "product",
+    "highRisk": false,
+    "decision": "",
+    "note": "",
+    "approvedBy": "",
+    "approvedOn": ""
+   },
+   {
+    "field": "limitations",
+    "required": true,
+    "state": "Missing",
+    "evidenceStatus": "MISSING",
+    "value": "",
+    "source": "",
+    "from": "Product",
+    "approver": "product",
+    "highRisk": false,
+    "decision": "",
+    "note": "Product must say what the Scheduler does not do",
+    "approvedBy": "",
+    "approvedOn": ""
+   },
+   {
+    "field": "sample_output_image",
+    "required": true,
+    "state": "Missing",
+    "evidenceStatus": "MISSING",
+    "value": "",
+    "source": "",
+    "from": "Product",
+    "approver": "product",
+    "highRisk": false,
+    "decision": "",
+    "note": "Needs a screenshot with invented sample data",
+    "approvedBy": "",
+    "approvedOn": ""
+   }
+  ],
+  "originality": {
+   "author": "Not named yet",
+   "ai": "",
+   "companyInputs": "",
+   "firstHand": "",
+   "type": "None identified yet",
+   "insight": "",
+   "insightNote": "",
+   "sources": "",
+   "factsChecked": "",
+   "claimsNeedingApproval": "",
+   "examples": "",
+   "dupRisk": "",
+   "claimRisk": "",
+   "reviewer": "",
+   "reviewDate": ""
+  },
+  "checklist": [
+   {
+    "n": 1,
+    "step": "Opportunity identified with evidence",
+    "status": "Done",
+    "evidence": "Batch B001 row K04; opportunity approval 2026-10-06",
+    "by": "Founder",
+    "date": "2026-10-06"
+   },
+   {
+    "n": 2,
+    "step": "Search intent, audience and results page reviewed",
+    "status": "Done",
+    "evidence": "Batch B001 row K04; opportunity approval 2026-10-06",
+    "by": "Founder",
+    "date": "2026-10-06"
+   },
+   {
+    "n": 3,
+    "step": "Overlap with existing pages checked",
+    "status": "Done",
+    "evidence": "Batch B001 row K04; opportunity approval 2026-10-06",
+    "by": "Founder",
+    "date": "2026-10-06"
+   },
+   {
+    "n": 4,
+    "step": "Opportunity approval recorded",
+    "status": "Done",
+    "evidence": "Batch B001 row K04; opportunity approval 2026-10-06",
+    "by": "Founder",
+    "date": "2026-10-06"
+   },
+   {
+    "n": 5,
+    "step": "Content brief written",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 6,
+    "step": "Required facts and evidence collected",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 7,
+    "step": "Original contribution recorded",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 8,
+    "step": "Brief approved and approval to generate granted",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 9,
+    "step": "Draft created from recorded facts only",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 10,
+    "step": "Human editorial review passed",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 11,
+    "step": "Subject-expert and legal review passed where required",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 12,
+    "step": "Content approval recorded",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 13,
+    "step": "Metadata, URL, internal links and schema checked",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 14,
+    "step": "Images, alt text and accessibility checked",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 15,
+    "step": "Staging, mobile and technical release gate passed",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 16,
+    "step": "Written publishing approval received",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 17,
+    "step": "Page published",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 18,
+    "step": "Live page verified, sitemap checked and URL inspected in Search Console",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 19,
+    "step": "Analytics verified and first performance review scheduled",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   }
+  ],
+  "draft": null,
+  "notes": []
+ },
+ {
+  "id": "P05",
+  "name": "Dispatch assistant",
+  "url": "/product/dispatch-assistant",
+  "existingUrl": "None",
+  "origin": "New proposed page",
+  "template": "T3",
+  "audience": "Shop owners",
+  "market": "Market B",
+  "purpose": "Explain the AI dispatch assistant, its limits and data handling",
+  "objective": "",
+  "searchObjective": "",
+  "keyword": "ai dispatch software",
+  "cluster": "C04",
+  "intent": "Commercial",
+  "kwSource": "Batch B001 (invented numbers)",
+  "volume": "140",
+  "difficulty": "",
+  "serp": "",
+  "overlap": "None found",
+  "originalRequired": "Yes",
+  "infoRequired": "",
+  "infoOwner": "",
+  "owner": "SEO lead",
+  "p4status": "approved",
+  "p5gate": "Not a release candidate yet",
+  "stage": "Brief approval",
+  "deps": [
+   "D1"
+  ],
+  "approvals": {
+   "opportunity": {
+    "status": "Approved",
+    "by": "Founder",
+    "date": "2026-10-06",
+    "note": ""
+   },
+   "brief": {
+    "status": "Requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "product": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "legal": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "founder": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "seo": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "publishing": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   }
+  },
+  "generationStatus": "Not started",
+  "draftLocation": "",
+  "reviewStatus": "",
+  "techQA": {
+   "status": "Not run",
+   "by": "",
+   "date": ""
+  },
+  "staging": "",
+  "publication": {
+   "liveUrl": "",
+   "date": "",
+   "verifiedOn": "",
+   "verifiedBy": "",
+   "httpStatus": ""
+  },
+  "indexation": "Not published",
+  "lastPerf": "",
+  "next": "SEO lead to approve the brief",
+  "blocker": "—",
+  "info": [
+   {
+    "field": "product_name",
+    "required": true,
+    "state": "Approved",
+    "evidenceStatus": "APPROVED",
+    "value": "Dispatch assistant",
+    "source": "Product sheet (fictional)",
+    "from": "Product",
+    "approver": "product",
+    "highRisk": false,
+    "decision": "",
+    "note": "",
+    "approvedBy": "Product lead",
+    "approvedOn": "2026-10-08"
+   },
+   {
+    "field": "recording_and_ai_disclosure",
+    "required": true,
+    "state": "Missing",
+    "evidenceStatus": "MISSING",
+    "value": "",
+    "source": "",
+    "from": "Legal",
+    "approver": "legal",
+    "highRisk": true,
+    "decision": "",
+    "note": "",
+    "approvedBy": "",
+    "approvedOn": ""
+   }
+  ],
+  "originality": {
+   "author": "Product lead",
+   "ai": "",
+   "companyInputs": "",
+   "firstHand": "",
+   "type": "Actual product demonstration",
+   "insight": "Walkthrough of a real day board with invented sample visits",
+   "insightNote": "",
+   "sources": "",
+   "factsChecked": "",
+   "claimsNeedingApproval": "",
+   "examples": "",
+   "dupRisk": "",
+   "claimRisk": "",
+   "reviewer": "",
+   "reviewDate": ""
+  },
+  "checklist": [
+   {
+    "n": 1,
+    "step": "Opportunity identified with evidence",
+    "status": "Done",
+    "evidence": "Brief v1 in the page record",
+    "by": "SEO lead",
+    "date": "2026-10-20"
+   },
+   {
+    "n": 2,
+    "step": "Search intent, audience and results page reviewed",
+    "status": "Done",
+    "evidence": "Brief v1 in the page record",
+    "by": "SEO lead",
+    "date": "2026-10-20"
+   },
+   {
+    "n": 3,
+    "step": "Overlap with existing pages checked",
+    "status": "Done",
+    "evidence": "Brief v1 in the page record",
+    "by": "SEO lead",
+    "date": "2026-10-20"
+   },
+   {
+    "n": 4,
+    "step": "Opportunity approval recorded",
+    "status": "Done",
+    "evidence": "Brief v1 in the page record",
+    "by": "SEO lead",
+    "date": "2026-10-20"
+   },
+   {
+    "n": 5,
+    "step": "Content brief written",
+    "status": "Done",
+    "evidence": "Brief v1 in the page record",
+    "by": "SEO lead",
+    "date": "2026-10-20"
+   },
+   {
+    "n": 6,
+    "step": "Required facts and evidence collected",
+    "status": "Done",
+    "evidence": "Brief v1 in the page record",
+    "by": "SEO lead",
+    "date": "2026-10-20"
+   },
+   {
+    "n": 7,
+    "step": "Original contribution recorded",
+    "status": "Done",
+    "evidence": "Brief v1 in the page record",
+    "by": "SEO lead",
+    "date": "2026-10-20"
+   },
+   {
+    "n": 8,
+    "step": "Brief approved and approval to generate granted",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 9,
+    "step": "Draft created from recorded facts only",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 10,
+    "step": "Human editorial review passed",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 11,
+    "step": "Subject-expert and legal review passed where required",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 12,
+    "step": "Content approval recorded",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 13,
+    "step": "Metadata, URL, internal links and schema checked",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 14,
+    "step": "Images, alt text and accessibility checked",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 15,
+    "step": "Staging, mobile and technical release gate passed",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 16,
+    "step": "Written publishing approval received",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 17,
+    "step": "Page published",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 18,
+    "step": "Live page verified, sitemap checked and URL inspected in Search Console",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 19,
+    "step": "Analytics verified and first performance review scheduled",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   }
+  ],
+  "draft": null,
+  "notes": []
+ },
+ {
+  "id": "P06",
+  "name": "Job reports",
+  "url": "/product/job-reports",
+  "existingUrl": "/job-reports (blocked, 404)",
+  "origin": "New proposed page",
+  "template": "T3",
+  "audience": "Shop owners and technicians",
+  "market": "Market A",
+  "purpose": "Explain digital job reports to owners and technicians",
+  "objective": "",
+  "searchObjective": "",
+  "keyword": "digital job report app",
+  "cluster": "C05",
+  "intent": "Commercial",
+  "kwSource": "Batch B001 (invented numbers)",
+  "volume": "70",
+  "difficulty": "",
+  "serp": "",
+  "overlap": "None found",
+  "originalRequired": "Yes",
+  "infoRequired": "",
+  "infoOwner": "",
+  "owner": "SEO lead",
+  "p4status": "approved",
+  "p5gate": "Released",
+  "stage": "Performance monitoring",
+  "deps": [],
+  "approvals": {
+   "opportunity": {
+    "status": "Approved",
+    "by": "Founder",
+    "date": "2026-10-06",
+    "note": ""
+   },
+   "brief": {
+    "status": "Approved",
+    "by": "SEO lead",
+    "date": "2026-10-09",
+    "note": ""
+   },
+   "product": {
+    "status": "Approved",
+    "by": "Product lead",
+    "date": "2026-10-21",
+    "note": ""
+   },
+   "legal": {
+    "status": "Not required",
+    "by": "",
+    "date": "",
+    "note": "No legal or privacy claims on the page"
+   },
+   "founder": {
+    "status": "Approved",
+    "by": "Founder",
+    "date": "2026-10-22",
+    "note": ""
+   },
+   "seo": {
+    "status": "Approved",
+    "by": "SEO lead",
+    "date": "2026-10-22",
+    "note": ""
+   },
+   "publishing": {
+    "status": "Approved",
+    "by": "Founder",
+    "date": "2026-11-02",
+    "note": "Written approval by email (fictional)"
+   }
+  },
+  "generationStatus": "Draft generated and edited",
+  "draftLocation": "CMS draft (fictional)",
+  "reviewStatus": "Passed",
+  "techQA": {
+   "status": "Passed",
+   "by": "Engineering",
+   "date": "2026-10-30"
+  },
+  "staging": "Checked on staging 2026-10-30",
+  "publication": {
+   "liveUrl": "https://kettlewick.example/product/job-reports",
+   "date": "2026-11-03",
+   "verifiedOn": "2026-11-03",
+   "verifiedBy": "SEO lead",
+   "httpStatus": "200"
+  },
+  "indexation": "Indexed (URL Inspection 2026-11-10)",
+  "lastPerf": "November 2026: 41 clicks, 1,820 impressions (invented)",
+  "next": "Review again in the December monthly review",
+  "blocker": "—",
+  "info": [
+   {
+    "field": "product_name",
+    "required": true,
+    "state": "Approved",
+    "evidenceStatus": "APPROVED",
+    "value": "Job reports",
+    "source": "Product sheet (fictional)",
+    "from": "Product",
+    "approver": "product",
+    "highRisk": false,
+    "decision": "",
+    "note": "",
+    "approvedBy": "Product lead",
+    "approvedOn": "2026-10-08"
+   },
+   {
+    "field": "limitations",
+    "required": true,
+    "state": "Approved",
+    "evidenceStatus": "APPROVED",
+    "value": "Job reports do not replace your invoicing tool.",
+    "source": "Product lead (fictional interview)",
+    "from": "Product",
+    "approver": "product",
+    "highRisk": false,
+    "decision": "",
+    "note": "",
+    "approvedBy": "Product lead",
+    "approvedOn": "2026-10-14"
+   },
+   {
+    "field": "secondary_audience_section",
+    "required": true,
+    "state": "Approved",
+    "evidenceStatus": "APPROVED",
+    "value": "Technicians fill in the report on their phone before leaving the site.",
+    "source": "Product demo notes (fictional)",
+    "from": "Product",
+    "approver": "product",
+    "highRisk": false,
+    "decision": "",
+    "note": "",
+    "approvedBy": "Product lead",
+    "approvedOn": "2026-10-14"
+   }
+  ],
+  "originality": {
+   "author": "Product lead",
+   "ai": "Outline and first draft from recorded facts only",
+   "companyInputs": "Product demo; three (fictional) shop interviews",
+   "firstHand": "Screenshots of a sample report with invented data",
+   "type": "Actual product demonstration",
+   "insight": "Shows a complete sample report and the three fields shops most often forget",
+   "insightNote": "",
+   "sources": "Interview notes (fictional)",
+   "factsChecked": "Yes, by Product lead",
+   "claimsNeedingApproval": "None remaining",
+   "examples": "Sample report",
+   "dupRisk": "Low",
+   "claimRisk": "Low",
+   "reviewer": "SEO lead",
+   "reviewDate": "2026-10-22"
+  },
+  "checklist": [
+   {
+    "n": 1,
+    "step": "Opportunity identified with evidence",
+    "status": "Done",
+    "evidence": "See page record and Google visibility",
+    "by": "SEO lead",
+    "date": "2026-11-10"
+   },
+   {
+    "n": 2,
+    "step": "Search intent, audience and results page reviewed",
+    "status": "Done",
+    "evidence": "See page record and Google visibility",
+    "by": "SEO lead",
+    "date": "2026-11-10"
+   },
+   {
+    "n": 3,
+    "step": "Overlap with existing pages checked",
+    "status": "Done",
+    "evidence": "See page record and Google visibility",
+    "by": "SEO lead",
+    "date": "2026-11-10"
+   },
+   {
+    "n": 4,
+    "step": "Opportunity approval recorded",
+    "status": "Done",
+    "evidence": "See page record and Google visibility",
+    "by": "SEO lead",
+    "date": "2026-11-10"
+   },
+   {
+    "n": 5,
+    "step": "Content brief written",
+    "status": "Done",
+    "evidence": "See page record and Google visibility",
+    "by": "SEO lead",
+    "date": "2026-11-10"
+   },
+   {
+    "n": 6,
+    "step": "Required facts and evidence collected",
+    "status": "Done",
+    "evidence": "See page record and Google visibility",
+    "by": "SEO lead",
+    "date": "2026-11-10"
+   },
+   {
+    "n": 7,
+    "step": "Original contribution recorded",
+    "status": "Done",
+    "evidence": "See page record and Google visibility",
+    "by": "SEO lead",
+    "date": "2026-11-10"
+   },
+   {
+    "n": 8,
+    "step": "Brief approved and approval to generate granted",
+    "status": "Done",
+    "evidence": "See page record and Google visibility",
+    "by": "SEO lead",
+    "date": "2026-11-10"
+   },
+   {
+    "n": 9,
+    "step": "Draft created from recorded facts only",
+    "status": "Done",
+    "evidence": "See page record and Google visibility",
+    "by": "SEO lead",
+    "date": "2026-11-10"
+   },
+   {
+    "n": 10,
+    "step": "Human editorial review passed",
+    "status": "Done",
+    "evidence": "See page record and Google visibility",
+    "by": "SEO lead",
+    "date": "2026-11-10"
+   },
+   {
+    "n": 11,
+    "step": "Subject-expert and legal review passed where required",
+    "status": "Done",
+    "evidence": "See page record and Google visibility",
+    "by": "SEO lead",
+    "date": "2026-11-10"
+   },
+   {
+    "n": 12,
+    "step": "Content approval recorded",
+    "status": "Done",
+    "evidence": "See page record and Google visibility",
+    "by": "SEO lead",
+    "date": "2026-11-10"
+   },
+   {
+    "n": 13,
+    "step": "Metadata, URL, internal links and schema checked",
+    "status": "Done",
+    "evidence": "See page record and Google visibility",
+    "by": "SEO lead",
+    "date": "2026-11-10"
+   },
+   {
+    "n": 14,
+    "step": "Images, alt text and accessibility checked",
+    "status": "Done",
+    "evidence": "See page record and Google visibility",
+    "by": "SEO lead",
+    "date": "2026-11-10"
+   },
+   {
+    "n": 15,
+    "step": "Staging, mobile and technical release gate passed",
+    "status": "Done",
+    "evidence": "See page record and Google visibility",
+    "by": "SEO lead",
+    "date": "2026-11-10"
+   },
+   {
+    "n": 16,
+    "step": "Written publishing approval received",
+    "status": "Done",
+    "evidence": "See page record and Google visibility",
+    "by": "SEO lead",
+    "date": "2026-11-10"
+   },
+   {
+    "n": 17,
+    "step": "Page published",
+    "status": "Done",
+    "evidence": "See page record and Google visibility",
+    "by": "SEO lead",
+    "date": "2026-11-10"
+   },
+   {
+    "n": 18,
+    "step": "Live page verified, sitemap checked and URL inspected in Search Console",
+    "status": "Done",
+    "evidence": "See page record and Google visibility",
+    "by": "SEO lead",
+    "date": "2026-11-10"
+   },
+   {
+    "n": 19,
+    "step": "Analytics verified and first performance review scheduled",
+    "status": "Done",
+    "evidence": "See page record and Google visibility",
+    "by": "SEO lead",
+    "date": "2026-11-10"
+   }
+  ],
+  "draft": {
+   "text": "TITLE: Job reports for appliance-repair shops\n\n## What a job report contains\nUses only recorded facts.",
+   "at": "2026-10-15T10:00:00Z",
+   "by": "SEO lead (fictional)"
+  },
+  "notes": []
+ },
+ {
+  "id": "P07",
+  "name": "Pricing",
+  "url": "/pricing",
+  "existingUrl": "None (redirects to /)",
+  "origin": "New proposed page",
+  "template": "T4",
+  "audience": "Shop owners",
+  "market": "",
+  "purpose": "Show pricing models",
+  "objective": "",
+  "searchObjective": "",
+  "keyword": "",
+  "cluster": "",
+  "intent": "",
+  "kwSource": "",
+  "volume": "",
+  "difficulty": "",
+  "serp": "",
+  "overlap": "None found",
+  "originalRequired": "Yes",
+  "infoRequired": "",
+  "infoOwner": "",
+  "owner": "SEO lead",
+  "p4status": "conditional",
+  "p5gate": "Not a release candidate yet",
+  "stage": "Opportunity identified",
+  "deps": [
+   "D9",
+   "D1"
+  ],
+  "approvals": {
+   "opportunity": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "brief": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "product": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "legal": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "founder": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "seo": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "publishing": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   }
+  },
+  "generationStatus": "Not started",
+  "draftLocation": "",
+  "reviewStatus": "",
+  "techQA": {
+   "status": "Not run",
+   "by": "",
+   "date": ""
+  },
+  "staging": "",
+  "publication": {
+   "liveUrl": "",
+   "date": "",
+   "verifiedOn": "",
+   "verifiedBy": "",
+   "httpStatus": ""
+  },
+  "indexation": "Not published",
+  "lastPerf": "",
+  "next": "Wait for D9, D1",
+  "blocker": "D9",
+  "info": [],
+  "originality": {
+   "author": "Not named yet",
+   "ai": "",
+   "companyInputs": "",
+   "firstHand": "",
+   "type": "None identified yet",
+   "insight": "",
+   "insightNote": "",
+   "sources": "",
+   "factsChecked": "",
+   "claimsNeedingApproval": "",
+   "examples": "",
+   "dupRisk": "",
+   "claimRisk": "",
+   "reviewer": "",
+   "reviewDate": ""
+  },
+  "checklist": null,
+  "draft": null,
+  "notes": []
+ },
+ {
+  "id": "P08",
+  "name": "Repair-shop scheduling guide",
+  "url": "/guides/repair-shop-scheduling",
+  "existingUrl": "None",
+  "origin": "New proposed page",
+  "template": "T6",
+  "audience": "Shop owners",
+  "market": "Market A",
+  "purpose": "Guide to scheduling for small repair shops",
+  "objective": "",
+  "searchObjective": "",
+  "keyword": "appliance repair shop scheduling",
+  "cluster": "C03",
+  "intent": "Commercial",
+  "kwSource": "Batch B001 (invented numbers)",
+  "volume": "110",
+  "difficulty": "",
+  "serp": "",
+  "overlap": "None found",
+  "originalRequired": "Yes",
+  "infoRequired": "",
+  "infoOwner": "",
+  "owner": "SEO lead",
+  "p4status": "approved",
+  "p5gate": "Not a release candidate yet",
+  "stage": "Content review",
+  "deps": [
+   "D1"
+  ],
+  "approvals": {
+   "opportunity": {
+    "status": "Approved",
+    "by": "Founder",
+    "date": "2026-10-06",
+    "note": ""
+   },
+   "brief": {
+    "status": "Approved",
+    "by": "SEO lead",
+    "date": "2026-10-27",
+    "note": ""
+   },
+   "product": {
+    "status": "Requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "legal": {
+    "status": "Not required",
+    "by": "",
+    "date": "",
+    "note": "Guide makes no legal claims"
+   },
+   "founder": {
+    "status": "Requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "seo": {
+    "status": "Approved",
+    "by": "SEO lead",
+    "date": "2026-11-24",
+    "note": ""
+   },
+   "publishing": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   }
+  },
+  "generationStatus": "Draft generated",
+  "draftLocation": "Control Centre draft",
+  "reviewStatus": "Waiting for product and founder approval",
+  "techQA": {
+   "status": "Not run",
+   "by": "",
+   "date": ""
+  },
+  "staging": "",
+  "publication": {
+   "liveUrl": "",
+   "date": "",
+   "verifiedOn": "",
+   "verifiedBy": "",
+   "httpStatus": ""
+  },
+  "indexation": "Not published",
+  "lastPerf": "",
+  "next": "Product and Founder to approve content",
+  "blocker": "—",
+  "info": [
+   {
+    "field": "direct_answer",
+    "required": true,
+    "state": "Approved",
+    "evidenceStatus": "APPROVED",
+    "value": "Good scheduling means fewer idle hours and fewer missed visits.",
+    "source": "Founder interview (fictional)",
+    "from": "Founder",
+    "approver": "founder",
+    "highRisk": true,
+    "decision": "",
+    "note": "",
+    "approvedBy": "Founder",
+    "approvedOn": "2026-10-27"
+   },
+   {
+    "field": "original_insight",
+    "required": true,
+    "state": "Approved",
+    "evidenceStatus": "APPROVED",
+    "value": "Shops that confirm visits the evening before see fewer no-shows (from 3 fictional interviews, not a statistic).",
+    "source": "Founder interview (fictional)",
+    "from": "Founder",
+    "approver": "founder",
+    "highRisk": true,
+    "decision": "",
+    "note": "",
+    "approvedBy": "Founder",
+    "approvedOn": "2026-10-27"
+   }
+  ],
+  "originality": {
+   "author": "Founder",
+   "ai": "Draft from recorded facts; human edit",
+   "companyInputs": "",
+   "firstHand": "",
+   "type": "Company knowledge",
+   "insight": "Evening-before confirmation habit from (fictional) shop interviews",
+   "insightNote": "",
+   "sources": "",
+   "factsChecked": "",
+   "claimsNeedingApproval": "",
+   "examples": "",
+   "dupRisk": "",
+   "claimRisk": "",
+   "reviewer": "",
+   "reviewDate": ""
+  },
+  "checklist": [
+   {
+    "n": 1,
+    "step": "Opportunity identified with evidence",
+    "status": "Done",
+    "evidence": "Brief and draft in the page record",
+    "by": "SEO lead",
+    "date": "2026-11-24"
+   },
+   {
+    "n": 2,
+    "step": "Search intent, audience and results page reviewed",
+    "status": "Done",
+    "evidence": "Brief and draft in the page record",
+    "by": "SEO lead",
+    "date": "2026-11-24"
+   },
+   {
+    "n": 3,
+    "step": "Overlap with existing pages checked",
+    "status": "Done",
+    "evidence": "Brief and draft in the page record",
+    "by": "SEO lead",
+    "date": "2026-11-24"
+   },
+   {
+    "n": 4,
+    "step": "Opportunity approval recorded",
+    "status": "Done",
+    "evidence": "Brief and draft in the page record",
+    "by": "SEO lead",
+    "date": "2026-11-24"
+   },
+   {
+    "n": 5,
+    "step": "Content brief written",
+    "status": "Done",
+    "evidence": "Brief and draft in the page record",
+    "by": "SEO lead",
+    "date": "2026-11-24"
+   },
+   {
+    "n": 6,
+    "step": "Required facts and evidence collected",
+    "status": "Done",
+    "evidence": "Brief and draft in the page record",
+    "by": "SEO lead",
+    "date": "2026-11-24"
+   },
+   {
+    "n": 7,
+    "step": "Original contribution recorded",
+    "status": "Done",
+    "evidence": "Brief and draft in the page record",
+    "by": "SEO lead",
+    "date": "2026-11-24"
+   },
+   {
+    "n": 8,
+    "step": "Brief approved and approval to generate granted",
+    "status": "Done",
+    "evidence": "Brief and draft in the page record",
+    "by": "SEO lead",
+    "date": "2026-11-24"
+   },
+   {
+    "n": 9,
+    "step": "Draft created from recorded facts only",
+    "status": "Done",
+    "evidence": "Brief and draft in the page record",
+    "by": "SEO lead",
+    "date": "2026-11-24"
+   },
+   {
+    "n": 10,
+    "step": "Human editorial review passed",
+    "status": "Done",
+    "evidence": "Brief and draft in the page record",
+    "by": "SEO lead",
+    "date": "2026-11-24"
+   },
+   {
+    "n": 11,
+    "step": "Subject-expert and legal review passed where required",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 12,
+    "step": "Content approval recorded",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 13,
+    "step": "Metadata, URL, internal links and schema checked",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 14,
+    "step": "Images, alt text and accessibility checked",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 15,
+    "step": "Staging, mobile and technical release gate passed",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 16,
+    "step": "Written publishing approval received",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 17,
+    "step": "Page published",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 18,
+    "step": "Live page verified, sitemap checked and URL inspected in Search Console",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   },
+   {
+    "n": 19,
+    "step": "Analytics verified and first performance review scheduled",
+    "status": "Not started",
+    "evidence": "",
+    "by": "",
+    "date": ""
+   }
+  ],
+  "draft": {
+   "text": "TITLE: Appliance repair shop scheduling: a practical guide\n\n## Confirm visits the evening before\nUses only recorded facts. [NEEDS: example from Product]",
+   "at": "2026-11-20T10:00:00Z",
+   "by": "SEO lead (fictional)"
+  },
+  "notes": []
+ },
+ {
+  "id": "P09",
+  "name": "RivalOne alternatives",
+  "url": "/compare/rivalone-alternatives",
+  "existingUrl": "None",
+  "origin": "New proposed page",
+  "template": "T5",
+  "audience": "Shop owners",
+  "market": "Market B",
+  "purpose": "Honest shortlist of alternatives to a fictional competitor",
+  "objective": "",
+  "searchObjective": "",
+  "keyword": "rivalone alternatives",
+  "cluster": "C06",
+  "intent": "Commercial",
+  "kwSource": "Batch B001 (invented numbers)",
+  "volume": "30",
+  "difficulty": "",
+  "serp": "",
+  "overlap": "None found",
+  "originalRequired": "Yes",
+  "infoRequired": "",
+  "infoOwner": "",
+  "owner": "SEO lead",
+  "p4status": "conditional",
+  "p5gate": "Not a release candidate yet",
+  "stage": "Opportunity identified",
+  "deps": [
+   "D11",
+   "D1"
+  ],
+  "approvals": {
+   "opportunity": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "brief": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "product": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "legal": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "founder": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "seo": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "publishing": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   }
+  },
+  "generationStatus": "Not started",
+  "draftLocation": "",
+  "reviewStatus": "",
+  "techQA": {
+   "status": "Not run",
+   "by": "",
+   "date": ""
+  },
+  "staging": "",
+  "publication": {
+   "liveUrl": "",
+   "date": "",
+   "verifiedOn": "",
+   "verifiedBy": "",
+   "httpStatus": ""
+  },
+  "indexation": "Not published",
+  "lastPerf": "",
+  "next": "Wait for D11, D1",
+  "blocker": "D11",
+  "info": [],
+  "originality": {
+   "author": "Not named yet",
+   "ai": "",
+   "companyInputs": "",
+   "firstHand": "",
+   "type": "None identified yet",
+   "insight": "",
+   "insightNote": "",
+   "sources": "",
+   "factsChecked": "",
+   "claimsNeedingApproval": "",
+   "examples": "",
+   "dupRisk": "",
+   "claimRisk": "",
+   "reviewer": "",
+   "reviewDate": ""
+  },
+  "checklist": null,
+  "draft": null,
+  "notes": []
+ },
+ {
+  "id": "P09b",
+  "name": "RivalTwo alternatives",
+  "url": "/compare/rivaltwo-alternatives",
+  "existingUrl": "None",
+  "origin": "New proposed page",
+  "template": "T5",
+  "audience": "Shop owners",
+  "market": "Market A",
+  "purpose": "As P09 for a second fictional competitor",
+  "objective": "",
+  "searchObjective": "",
+  "keyword": "rivaltwo alternatives",
+  "cluster": "C06",
+  "intent": "Commercial",
+  "kwSource": "Batch B001 (invented numbers)",
+  "volume": "",
+  "difficulty": "",
+  "serp": "",
+  "overlap": "None found",
+  "originalRequired": "Yes",
+  "infoRequired": "",
+  "infoOwner": "",
+  "owner": "SEO lead",
+  "p4status": "conditional",
+  "p5gate": "Not a release candidate yet",
+  "stage": "Opportunity identified",
+  "deps": [
+   "D1",
+   "D11"
+  ],
+  "approvals": {
+   "opportunity": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "brief": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "product": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "legal": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "founder": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "seo": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "publishing": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   }
+  },
+  "generationStatus": "Not started",
+  "draftLocation": "",
+  "reviewStatus": "",
+  "techQA": {
+   "status": "Not run",
+   "by": "",
+   "date": ""
+  },
+  "staging": "",
+  "publication": {
+   "liveUrl": "",
+   "date": "",
+   "verifiedOn": "",
+   "verifiedBy": "",
+   "httpStatus": ""
+  },
+  "indexation": "Not published",
+  "lastPerf": "",
+  "next": "Wait for D1, D11",
+  "blocker": "D1, D11, MEASURE-K10",
+  "info": [],
+  "originality": {
+   "author": "Not named yet",
+   "ai": "",
+   "companyInputs": "",
+   "firstHand": "",
+   "type": "None identified yet",
+   "insight": "",
+   "insightNote": "",
+   "sources": "",
+   "factsChecked": "",
+   "claimsNeedingApproval": "",
+   "examples": "",
+   "dupRisk": "",
+   "claimRisk": "",
+   "reviewer": "",
+   "reviewDate": ""
+  },
+  "checklist": null,
+  "draft": null,
+  "notes": []
+ },
+ {
+  "id": "P10",
+  "name": "Maintenance plans",
+  "url": "/maintenance-plans",
+  "existingUrl": "None",
+  "origin": "New proposed page",
+  "template": "T3-service",
+  "audience": "Shop owners",
+  "market": "Market A",
+  "purpose": "Explain maintenance plans as a service",
+  "objective": "",
+  "searchObjective": "",
+  "keyword": "appliance maintenance plan software",
+  "cluster": "C07",
+  "intent": "Commercial",
+  "kwSource": "Batch B001 (invented numbers)",
+  "volume": "50",
+  "difficulty": "",
+  "serp": "",
+  "overlap": "None found",
+  "originalRequired": "Yes",
+  "infoRequired": "",
+  "infoOwner": "",
+  "owner": "SEO lead",
+  "p4status": "conditional",
+  "p5gate": "Not a release candidate yet",
+  "stage": "Opportunity identified",
+  "deps": [
+   "D2",
+   "D1"
+  ],
+  "approvals": {
+   "opportunity": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "brief": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "product": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "legal": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "founder": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "seo": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "publishing": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   }
+  },
+  "generationStatus": "Not started",
+  "draftLocation": "",
+  "reviewStatus": "",
+  "techQA": {
+   "status": "Not run",
+   "by": "",
+   "date": ""
+  },
+  "staging": "",
+  "publication": {
+   "liveUrl": "",
+   "date": "",
+   "verifiedOn": "",
+   "verifiedBy": "",
+   "httpStatus": ""
+  },
+  "indexation": "Not published",
+  "lastPerf": "",
+  "next": "Wait for D2, D1",
+  "blocker": "D2, D1",
+  "info": [],
+  "originality": {
+   "author": "Not named yet",
+   "ai": "",
+   "companyInputs": "",
+   "firstHand": "",
+   "type": "None identified yet",
+   "insight": "",
+   "insightNote": "",
+   "sources": "",
+   "factsChecked": "",
+   "claimsNeedingApproval": "",
+   "examples": "",
+   "dupRisk": "",
+   "claimRisk": "",
+   "reviewer": "",
+   "reviewDate": ""
+  },
+  "checklist": null,
+  "draft": null,
+  "notes": []
+ },
+ {
+  "id": "P11",
+  "name": "Appliance technicians",
+  "url": "/trades/appliance-technicians",
+  "existingUrl": "None",
+  "origin": "New proposed page",
+  "template": "T3-role",
+  "audience": "Shop owners",
+  "market": "Market A",
+  "purpose": "How shops find and check appliance technicians",
+  "objective": "",
+  "searchObjective": "",
+  "keyword": "hire appliance technician",
+  "cluster": "C08",
+  "intent": "Commercial",
+  "kwSource": "Batch B001 (invented numbers)",
+  "volume": "170",
+  "difficulty": "",
+  "serp": "",
+  "overlap": "None found",
+  "originalRequired": "Yes",
+  "infoRequired": "",
+  "infoOwner": "",
+  "owner": "SEO lead",
+  "p4status": "conditional",
+  "p5gate": "Not a release candidate yet",
+  "stage": "Opportunity identified",
+  "deps": [
+   "D3",
+   "D1"
+  ],
+  "approvals": {
+   "opportunity": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "brief": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "product": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "legal": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "founder": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "seo": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "publishing": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   }
+  },
+  "generationStatus": "Not started",
+  "draftLocation": "",
+  "reviewStatus": "",
+  "techQA": {
+   "status": "Not run",
+   "by": "",
+   "date": ""
+  },
+  "staging": "",
+  "publication": {
+   "liveUrl": "",
+   "date": "",
+   "verifiedOn": "",
+   "verifiedBy": "",
+   "httpStatus": ""
+  },
+  "indexation": "Not published",
+  "lastPerf": "",
+  "next": "Wait for D3, D1",
+  "blocker": "D3, D1",
+  "info": [],
+  "originality": {
+   "author": "Not named yet",
+   "ai": "",
+   "companyInputs": "",
+   "firstHand": "",
+   "type": "None identified yet",
+   "insight": "",
+   "insightNote": "",
+   "sources": "",
+   "factsChecked": "",
+   "claimsNeedingApproval": "",
+   "examples": "",
+   "dupRisk": "",
+   "claimRisk": "",
+   "reviewer": "",
+   "reviewDate": ""
+  },
+  "checklist": null,
+  "draft": null,
+  "notes": []
+ },
+ {
+  "id": "P12",
+  "name": "Field-service software guide",
+  "url": "/guides/field-service-software",
+  "existingUrl": "None",
+  "origin": "New proposed page",
+  "template": "T6",
+  "audience": "Shop owners",
+  "market": "Market B",
+  "purpose": "Category guide",
+  "objective": "",
+  "searchObjective": "",
+  "keyword": "field service software",
+  "cluster": "C09",
+  "intent": "Commercial",
+  "kwSource": "Batch B001 (invented numbers)",
+  "volume": "880",
+  "difficulty": "",
+  "serp": "",
+  "overlap": "None found",
+  "originalRequired": "Yes",
+  "infoRequired": "",
+  "infoOwner": "",
+  "owner": "SEO lead",
+  "p4status": "conditional",
+  "p5gate": "Not a release candidate yet",
+  "stage": "Opportunity identified",
+  "deps": [
+   "D1"
+  ],
+  "approvals": {
+   "opportunity": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "brief": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "product": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "legal": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "founder": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "seo": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "publishing": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   }
+  },
+  "generationStatus": "Not started",
+  "draftLocation": "",
+  "reviewStatus": "",
+  "techQA": {
+   "status": "Not run",
+   "by": "",
+   "date": ""
+  },
+  "staging": "",
+  "publication": {
+   "liveUrl": "",
+   "date": "",
+   "verifiedOn": "",
+   "verifiedBy": "",
+   "httpStatus": ""
+  },
+  "indexation": "Not published",
+  "lastPerf": "",
+  "next": "Wait for D1",
+  "blocker": "D1",
+  "info": [],
+  "originality": {
+   "author": "Not named yet",
+   "ai": "",
+   "companyInputs": "",
+   "firstHand": "",
+   "type": "None identified yet",
+   "insight": "",
+   "insightNote": "",
+   "sources": "",
+   "factsChecked": "",
+   "claimsNeedingApproval": "",
+   "examples": "",
+   "dupRisk": "",
+   "claimRisk": "",
+   "reviewer": "",
+   "reviewDate": ""
+  },
+  "checklist": null,
+  "draft": null,
+  "notes": []
+ },
+ {
+  "id": "P13",
+  "name": "Job board",
+  "url": "/jobs",
+  "existingUrl": "/jobs",
+  "origin": "Existing live page",
+  "template": "T7",
+  "audience": "Technicians",
+  "market": "",
+  "purpose": "Browse open technician jobs",
+  "objective": "",
+  "searchObjective": "",
+  "keyword": "",
+  "cluster": "",
+  "intent": "",
+  "kwSource": "",
+  "volume": "",
+  "difficulty": "",
+  "serp": "",
+  "overlap": "None found",
+  "originalRequired": "No",
+  "infoRequired": "",
+  "infoOwner": "",
+  "owner": "SEO lead",
+  "p4status": "approved",
+  "p5gate": "Not a release candidate yet",
+  "stage": "Published",
+  "deps": [],
+  "approvals": {
+   "opportunity": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "brief": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "product": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "legal": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "founder": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "seo": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "publishing": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   }
+  },
+  "generationStatus": "Existing page – not generated here",
+  "draftLocation": "",
+  "reviewStatus": "",
+  "techQA": {
+   "status": "Not run",
+   "by": "",
+   "date": ""
+  },
+  "staging": "",
+  "publication": {
+   "liveUrl": "https://kettlewick.example/jobs",
+   "date": "",
+   "verifiedOn": "2026-09-08",
+   "verifiedBy": "SEO lead",
+   "httpStatus": "200"
+  },
+  "indexation": "See Google visibility",
+  "lastPerf": "",
+  "next": "Keep under monitoring",
+  "blocker": "—",
+  "info": [],
+  "originality": {
+   "author": "Not named yet",
+   "ai": "",
+   "companyInputs": "",
+   "firstHand": "",
+   "type": "None identified yet",
+   "insight": "",
+   "insightNote": "",
+   "sources": "",
+   "factsChecked": "",
+   "claimsNeedingApproval": "",
+   "examples": "",
+   "dupRisk": "",
+   "claimRisk": "",
+   "reviewer": "",
+   "reviewDate": ""
+  },
+  "checklist": null,
+  "draft": null,
+  "notes": []
+ },
+ {
+  "id": "P14",
+  "name": "Job detail",
+  "url": "/jobs/{job-id}",
+  "existingUrl": "/jobs/{uuid}",
+  "origin": "Existing live page",
+  "template": "T7",
+  "audience": "Technicians",
+  "market": "",
+  "purpose": "One job",
+  "objective": "",
+  "searchObjective": "",
+  "keyword": "",
+  "cluster": "",
+  "intent": "",
+  "kwSource": "",
+  "volume": "",
+  "difficulty": "",
+  "serp": "",
+  "overlap": "None found",
+  "originalRequired": "No",
+  "infoRequired": "",
+  "infoOwner": "",
+  "owner": "SEO lead",
+  "p4status": "blocked",
+  "p5gate": "Not a release candidate yet",
+  "stage": "Published",
+  "deps": [
+   "D10",
+   "D5"
+  ],
+  "approvals": {
+   "opportunity": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "brief": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "product": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "legal": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "founder": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "seo": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "publishing": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   }
+  },
+  "generationStatus": "Existing page – not generated here",
+  "draftLocation": "",
+  "reviewStatus": "",
+  "techQA": {
+   "status": "Not run",
+   "by": "",
+   "date": ""
+  },
+  "staging": "",
+  "publication": {
+   "liveUrl": "",
+   "date": "",
+   "verifiedOn": "2026-09-08",
+   "verifiedBy": "SEO lead",
+   "httpStatus": "200"
+  },
+  "indexation": "See Google visibility",
+  "lastPerf": "",
+  "next": "Privacy decision D10 first",
+  "blocker": "D10, D5, ACCESS-JOBDATA",
+  "info": [],
+  "originality": {
+   "author": "Not named yet",
+   "ai": "",
+   "companyInputs": "",
+   "firstHand": "",
+   "type": "None identified yet",
+   "insight": "",
+   "insightNote": "",
+   "sources": "",
+   "factsChecked": "",
+   "claimsNeedingApproval": "",
+   "examples": "",
+   "dupRisk": "",
+   "claimRisk": "",
+   "reviewer": "",
+   "reviewDate": ""
+  },
+  "checklist": null,
+  "draft": null,
+  "notes": []
+ },
+ {
+  "id": "P15",
+  "name": "Companies directory",
+  "url": "/companies",
+  "existingUrl": "/companies",
+  "origin": "Existing live page",
+  "template": "T7",
+  "audience": "Technicians",
+  "market": "",
+  "purpose": "Browse hiring shops",
+  "objective": "",
+  "searchObjective": "",
+  "keyword": "",
+  "cluster": "",
+  "intent": "",
+  "kwSource": "",
+  "volume": "",
+  "difficulty": "",
+  "serp": "",
+  "overlap": "None found",
+  "originalRequired": "No",
+  "infoRequired": "",
+  "infoOwner": "",
+  "owner": "SEO lead",
+  "p4status": "blocked",
+  "p5gate": "Not a release candidate yet",
+  "stage": "Published",
+  "deps": [
+   "D10"
+  ],
+  "approvals": {
+   "opportunity": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "brief": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "product": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "legal": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "founder": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "seo": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "publishing": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   }
+  },
+  "generationStatus": "Existing page – not generated here",
+  "draftLocation": "",
+  "reviewStatus": "",
+  "techQA": {
+   "status": "Not run",
+   "by": "",
+   "date": ""
+  },
+  "staging": "",
+  "publication": {
+   "liveUrl": "https://kettlewick.example/companies",
+   "date": "",
+   "verifiedOn": "2026-09-08",
+   "verifiedBy": "SEO lead",
+   "httpStatus": "200"
+  },
+  "indexation": "See Google visibility",
+  "lastPerf": "",
+  "next": "Privacy decision D10 first",
+  "blocker": "D10",
+  "info": [],
+  "originality": {
+   "author": "Not named yet",
+   "ai": "",
+   "companyInputs": "",
+   "firstHand": "",
+   "type": "None identified yet",
+   "insight": "",
+   "insightNote": "",
+   "sources": "",
+   "factsChecked": "",
+   "claimsNeedingApproval": "",
+   "examples": "",
+   "dupRisk": "",
+   "claimRisk": "",
+   "reviewer": "",
+   "reviewDate": ""
+  },
+  "checklist": null,
+  "draft": null,
+  "notes": []
+ },
+ {
+  "id": "P16",
+  "name": "Company detail",
+  "url": "/companies/{company-id}",
+  "existingUrl": "/companies/{uuid}",
+  "origin": "Existing live page",
+  "template": "T7",
+  "audience": "Technicians",
+  "market": "",
+  "purpose": "One shop",
+  "objective": "",
+  "searchObjective": "",
+  "keyword": "",
+  "cluster": "",
+  "intent": "",
+  "kwSource": "",
+  "volume": "",
+  "difficulty": "",
+  "serp": "",
+  "overlap": "None found",
+  "originalRequired": "No",
+  "infoRequired": "",
+  "infoOwner": "",
+  "owner": "SEO lead",
+  "p4status": "blocked",
+  "p5gate": "Not a release candidate yet",
+  "stage": "Published",
+  "deps": [
+   "D10"
+  ],
+  "approvals": {
+   "opportunity": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "brief": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "product": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "legal": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "founder": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "seo": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "publishing": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   }
+  },
+  "generationStatus": "Existing page – not generated here",
+  "draftLocation": "",
+  "reviewStatus": "",
+  "techQA": {
+   "status": "Not run",
+   "by": "",
+   "date": ""
+  },
+  "staging": "",
+  "publication": {
+   "liveUrl": "",
+   "date": "",
+   "verifiedOn": "2026-09-08",
+   "verifiedBy": "SEO lead",
+   "httpStatus": "200"
+  },
+  "indexation": "See Google visibility",
+  "lastPerf": "",
+  "next": "Privacy decision D10 first",
+  "blocker": "D10",
+  "info": [],
+  "originality": {
+   "author": "Not named yet",
+   "ai": "",
+   "companyInputs": "",
+   "firstHand": "",
+   "type": "None identified yet",
+   "insight": "",
+   "insightNote": "",
+   "sources": "",
+   "factsChecked": "",
+   "claimsNeedingApproval": "",
+   "examples": "",
+   "dupRisk": "",
+   "claimRisk": "",
+   "reviewer": "",
+   "reviewDate": ""
+  },
+  "checklist": null,
+  "draft": null,
+  "notes": []
+ },
+ {
+  "id": "P17",
+  "name": "Privacy policy",
+  "url": "/privacy",
+  "existingUrl": "/privacy",
+  "origin": "Existing live page",
+  "template": "—",
+  "audience": "All",
+  "market": "",
+  "purpose": "Legal",
+  "objective": "",
+  "searchObjective": "",
+  "keyword": "",
+  "cluster": "",
+  "intent": "",
+  "kwSource": "",
+  "volume": "",
+  "difficulty": "",
+  "serp": "",
+  "overlap": "None found",
+  "originalRequired": "No",
+  "infoRequired": "",
+  "infoOwner": "",
+  "owner": "SEO lead",
+  "p4status": "approved",
+  "p5gate": "Not a release candidate yet",
+  "stage": "Published",
+  "deps": [],
+  "approvals": {
+   "opportunity": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "brief": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "product": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "legal": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "founder": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "seo": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "publishing": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   }
+  },
+  "generationStatus": "Existing page – not generated here",
+  "draftLocation": "",
+  "reviewStatus": "",
+  "techQA": {
+   "status": "Not run",
+   "by": "",
+   "date": ""
+  },
+  "staging": "",
+  "publication": {
+   "liveUrl": "https://kettlewick.example/privacy",
+   "date": "",
+   "verifiedOn": "2026-09-08",
+   "verifiedBy": "SEO lead",
+   "httpStatus": "200"
+  },
+  "indexation": "See Google visibility",
+  "lastPerf": "",
+  "next": "Keep under monitoring",
+  "blocker": "—",
+  "info": [],
+  "originality": {
+   "author": "Not named yet",
+   "ai": "",
+   "companyInputs": "",
+   "firstHand": "",
+   "type": "None identified yet",
+   "insight": "",
+   "insightNote": "",
+   "sources": "",
+   "factsChecked": "",
+   "claimsNeedingApproval": "",
+   "examples": "",
+   "dupRisk": "",
+   "claimRisk": "",
+   "reviewer": "",
+   "reviewDate": ""
+  },
+  "checklist": null,
+  "draft": null,
+  "notes": []
+ },
+ {
+  "id": "P18",
+  "name": "Terms",
+  "url": "/terms",
+  "existingUrl": "/terms",
+  "origin": "Existing live page",
+  "template": "—",
+  "audience": "All",
+  "market": "",
+  "purpose": "Legal",
+  "objective": "",
+  "searchObjective": "",
+  "keyword": "",
+  "cluster": "",
+  "intent": "",
+  "kwSource": "",
+  "volume": "",
+  "difficulty": "",
+  "serp": "",
+  "overlap": "None found",
+  "originalRequired": "No",
+  "infoRequired": "",
+  "infoOwner": "",
+  "owner": "SEO lead",
+  "p4status": "approved",
+  "p5gate": "Not a release candidate yet",
+  "stage": "Published",
+  "deps": [],
+  "approvals": {
+   "opportunity": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "brief": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "product": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "legal": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "founder": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "seo": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   },
+   "publishing": {
+    "status": "Not requested",
+    "by": "",
+    "date": "",
+    "note": ""
+   }
+  },
+  "generationStatus": "Existing page – not generated here",
+  "draftLocation": "",
+  "reviewStatus": "",
+  "techQA": {
+   "status": "Not run",
+   "by": "",
+   "date": ""
+  },
+  "staging": "",
+  "publication": {
+   "liveUrl": "https://kettlewick.example/terms",
+   "date": "",
+   "verifiedOn": "2026-09-08",
+   "verifiedBy": "SEO lead",
+   "httpStatus": "200"
+  },
+  "indexation": "See Google visibility",
+  "lastPerf": "",
+  "next": "Keep under monitoring",
+  "blocker": "—",
+  "info": [],
+  "originality": {
+   "author": "Not named yet",
+   "ai": "",
+   "companyInputs": "",
+   "firstHand": "",
+   "type": "None identified yet",
+   "insight": "",
+   "insightNote": "",
+   "sources": "",
+   "factsChecked": "",
+   "claimsNeedingApproval": "",
+   "examples": "",
+   "dupRisk": "",
+   "claimRisk": "",
+   "reviewer": "",
+   "reviewDate": ""
+  },
+  "checklist": null,
+  "draft": null,
+  "notes": []
+ }
+]

@@ -1,0 +1,130 @@
+{
+ "_readme": "FICTIONAL example company. Every value is invented to show how the framework is used. Status: Reusable template (example).",
+ "configVersion": 1,
+ "company": {
+  "name": "Kettlewick",
+  "legalName": "",
+  "oneLineDescription": "Scheduling and job-report software for independent appliance-repair shops (fictional).",
+  "markets": [
+   "Market A",
+   "Market B"
+  ],
+  "audiences": [
+   "Shop owners",
+   "Technicians"
+  ],
+  "products": [
+   {
+    "name": "Scheduler",
+    "oneLine": "A booking board that assigns repair visits to technicians.",
+    "url": "/product/scheduler"
+   },
+   {
+    "name": "Dispatch assistant",
+    "oneLine": "Suggests which technician should take each visit; a person always confirms.",
+    "url": "/product/dispatch-assistant"
+   },
+   {
+    "name": "Job reports",
+    "oneLine": "Digital job reports technicians complete on site.",
+    "url": "/product/job-reports"
+   }
+  ],
+  "competitors": [
+   "RivalOne",
+   "RivalTwo"
+  ]
+ },
+ "websites": {
+  "domains": [
+   "kettlewick.example",
+   "profiles.kettlewick.example"
+  ],
+  "primaryDomain": "kettlewick.example",
+  "cms": "Headless CMS (fictional)",
+  "searchConsoleProperties": [
+   "kettlewick.example (Domain property)"
+  ],
+  "_note": "Do not put passwords, tokens, API keys or analytics measurement IDs in this file."
+ },
+ "brandIntelligence": {
+  "_note": "Points to the brand system the company already has. Not recreated here.",
+  "source": "Kettlewick brand book v2 (fictional, kept in the company's own drive)",
+  "sourceType": "Brand book",
+  "lastReviewed": "2026-09-01",
+  "voiceSummary": "Plain, practical, written for busy shop owners. No hype. Explain what the product does and what it does not do.",
+  "approvedClaims": [
+   "Built for independent appliance-repair shops",
+   "A person confirms every dispatch suggestion"
+  ],
+  "claimsNeedingApproval": [
+   "Time saved per week",
+   "Number of shops using Kettlewick"
+  ],
+  "forbiddenClaims": [
+   "Guaranteed revenue increase",
+   "Fully automatic dispatch"
+  ],
+  "terminology": {
+   "visit": "Use 'repair visit', not 'ticket'",
+   "technician": "Use 'technician', not 'tech'"
+  }
+ },
+ "team": {
+  "roles": [
+   "SEO lead",
+   "Founder",
+   "Product",
+   "Legal",
+   "Engineering",
+   "Operations",
+   "Marketing"
+  ],
+  "approvers": {
+   "opportunity": "Founder",
+   "brief": "SEO lead",
+   "product": "Product",
+   "legal": "Legal",
+   "founder": "Founder",
+   "seo": "SEO lead",
+   "publishing": "Founder"
+  }
+ },
+ "scope": {
+  "excludedTopics": [
+   "Consumer repair how-to content",
+   "Consumer 'near me' searches",
+   "Technician salary content"
+  ],
+  "standingRules": [
+   "No blog until SP1 is decided",
+   "No programmatic pages (SP2)"
+  ]
+ },
+ "privacy": {
+  "allowedEmailDomains": [
+   "kettlewick.example"
+  ],
+  "forbiddenSources": [
+   "profiles.kettlewick.example",
+   "internal-crm",
+   "partner-data-feed"
+  ],
+  "personalDataRules": "Technician profiles and customer details never appear on marketing pages."
+ },
+ "tools": {
+  "keywordTool": "Any keyword tool (example uses invented numbers)",
+  "crawler": "Any crawler",
+  "other": []
+ },
+ "workspace": {
+  "topTaskIds": [
+   "T-002",
+   "T-102",
+   "T-104",
+   "T-015",
+   "T-016"
+  ],
+  "defaultRole": "SEO lead"
+ }
+}

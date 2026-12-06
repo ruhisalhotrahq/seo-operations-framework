@@ -1,0 +1,26 @@
+[
+ {
+  "id": "H001",
+  "at": "2026-10-01T12:00:00Z",
+  "entity": "Question",
+  "recId": "D0",
+  "field": "status",
+  "from": "Open – unanswered",
+  "to": "Approved",
+  "byName": "Founder (fictional)",
+  "by": "",
+  "note": "Architecture sign-off"
+ },
+ {
+  "id": "H002",
+  "at": "2026-11-10T09:00:00Z",
+  "entity": "URL",
+  "recId": "U02",
+  "field": "GSC result",
+  "from": "Not checked",
+  "to": "Indexed",
+  "byName": "SEO lead (fictional)",
+  "by": "",
+  "note": "GSC URL Inspection (manual check) 2026-11-10"
+ }
+]

@@ -1,0 +1,301 @@
+{
+  "_note": "Page status reconciliation. status: approved | conditional | blocked | excluded. 'approved' = no open decision blocks building the automation for this page; release still needs D0 and approved content.",
+  "pages": {
+    "P01": {
+      "status": "approved",
+      "journey": "buyer",
+      "blockedBy": [],
+      "fieldDecisions": [
+        "D7"
+      ],
+      "releaseNeeds": [
+        "ENG-01 canonical tags"
+      ],
+      "reason": "Existing page"
+    },
+    "P02": {
+      "status": "approved",
+      "journey": "both",
+      "blockedBy": [],
+      "fieldDecisions": [
+        "D7"
+      ],
+      "releaseNeeds": [
+        "ENG-03 catch-all redirect"
+      ],
+      "reason": "Trust page"
+    },
+    "P03": {
+      "status": "conditional",
+      "journey": "jobseeker",
+      "blockedBy": [
+        "D8"
+      ],
+      "fieldDecisions": [],
+      "releaseNeeds": [
+        "ENG-04 query redirects"
+      ],
+      "reason": "Address pending D8"
+    },
+    "P04": {
+      "status": "approved",
+      "journey": "buyer",
+      "blockedBy": [],
+      "fieldDecisions": [
+        "D1"
+      ],
+      "releaseNeeds": [],
+      "reason": "Core product page"
+    },
+    "P05": {
+      "status": "approved",
+      "journey": "buyer",
+      "blockedBy": [],
+      "fieldDecisions": [
+        "D1"
+      ],
+      "releaseNeeds": [],
+      "reason": "AI keyword conditional on D4",
+      "conditionalKeywords": {
+        "K05": "D4"
+      }
+    },
+    "P06": {
+      "status": "approved",
+      "journey": "both",
+      "blockedBy": [],
+      "fieldDecisions": [],
+      "releaseNeeds": [],
+      "reason": "Old route redirect blocked separately; released in the example story"
+    },
+    "P07": {
+      "status": "conditional",
+      "journey": "buyer",
+      "blockedBy": [
+        "D9"
+      ],
+      "fieldDecisions": [
+        "D1"
+      ],
+      "releaseNeeds": [
+        "ENG-03"
+      ],
+      "reason": "Conditional on D9"
+    },
+    "P08": {
+      "status": "approved",
+      "journey": "buyer",
+      "blockedBy": [],
+      "fieldDecisions": [
+        "D1"
+      ],
+      "releaseNeeds": [],
+      "reason": "Needs original insight"
+    },
+    "P09": {
+      "status": "conditional",
+      "journey": "buyer",
+      "blockedBy": [
+        "D11"
+      ],
+      "fieldDecisions": [
+        "D1"
+      ],
+      "releaseNeeds": [],
+      "reason": "Legal rules first"
+    },
+    "P09b": {
+      "status": "conditional",
+      "journey": "buyer",
+      "blockedBy": [
+        "D1",
+        "D11",
+        "MEASURE-K10"
+      ],
+      "fieldDecisions": [],
+      "releaseNeeds": [],
+      "reason": "Unmeasured"
+    },
+    "P10": {
+      "status": "conditional",
+      "journey": "buyer",
+      "blockedBy": [
+        "D2",
+        "D1"
+      ],
+      "fieldDecisions": [],
+      "releaseNeeds": [],
+      "reason": "Only if sold on its own"
+    },
+    "P11": {
+      "status": "conditional",
+      "journey": "buyer",
+      "blockedBy": [
+        "D3",
+        "D1"
+      ],
+      "fieldDecisions": [],
+      "releaseNeeds": [],
+      "reason": "Only if a real checklist exists"
+    },
+    "P12": {
+      "status": "conditional",
+      "journey": "buyer",
+      "blockedBy": [
+        "D1"
+      ],
+      "fieldDecisions": [],
+      "releaseNeeds": [],
+      "reason": "Market decision"
+    },
+    "P13": {
+      "status": "approved",
+      "journey": "jobseeker",
+      "blockedBy": [],
+      "fieldDecisions": [],
+      "releaseNeeds": [
+        "ENG-01"
+      ],
+      "reason": "Canonical fix only",
+      "scope": "technical-hygiene-only"
+    },
+    "P14": {
+      "status": "blocked",
+      "journey": "jobseeker",
+      "blockedBy": [
+        "D10",
+        "D5",
+        "ACCESS-JOBDATA"
+      ],
+      "fieldDecisions": [],
+      "releaseNeeds": [],
+      "reason": "Privacy and data access"
+    },
+    "P15": {
+      "status": "blocked",
+      "journey": "jobseeker",
+      "blockedBy": [
+        "D10"
+      ],
+      "fieldDecisions": [],
+      "releaseNeeds": [],
+      "reason": "Privacy hold"
+    },
+    "P16": {
+      "status": "blocked",
+      "journey": "jobseeker",
+      "blockedBy": [
+        "D10"
+      ],
+      "fieldDecisions": [],
+      "releaseNeeds": [],
+      "reason": "Privacy hold"
+    },
+    "P17": {
+      "status": "approved",
+      "journey": "neutral",
+      "blockedBy": [],
+      "fieldDecisions": [],
+      "releaseNeeds": [],
+      "reason": "Existing legal page"
+    },
+    "P18": {
+      "status": "approved",
+      "journey": "neutral",
+      "blockedBy": [],
+      "fieldDecisions": [],
+      "releaseNeeds": [],
+      "reason": "Existing legal page"
+    },
+    "R01": {
+      "status": "blocked",
+      "journey": "app",
+      "blockedBy": [
+        "D6"
+      ],
+      "reason": "Route"
+    },
+    "R02": {
+      "status": "blocked",
+      "journey": "app",
+      "blockedBy": [
+        "D6"
+      ],
+      "reason": "Route"
+    },
+    "R03": {
+      "status": "blocked",
+      "journey": "app",
+      "blockedBy": [
+        "ENG-VERIFY-TECHNICIAN"
+      ],
+      "reason": "Route"
+    },
+    "R04": {
+      "status": "conditional",
+      "journey": "jobseeker",
+      "blockedBy": [
+        "D8"
+      ],
+      "reason": "Route"
+    },
+    "R05": {
+      "status": "conditional",
+      "journey": "jobseeker",
+      "blockedBy": [
+        "D8"
+      ],
+      "reason": "Route"
+    },
+    "R06": {
+      "status": "blocked",
+      "journey": "app",
+      "blockedBy": [
+        "ENG-VERIFY-JOBREPORTS"
+      ],
+      "reason": "Route"
+    },
+    "R07": {
+      "status": "blocked",
+      "journey": "app",
+      "blockedBy": [
+        "ENG-VERIFY-BOOK"
+      ],
+      "reason": "Route"
+    },
+    "R08": {
+      "status": "blocked",
+      "journey": "system",
+      "blockedBy": [
+        "SP4",
+        "ACCESS-SOURCE"
+      ],
+      "reason": "Route"
+    },
+    "R09": {
+      "status": "blocked",
+      "journey": "system",
+      "blockedBy": [
+        "SP4",
+        "ACCESS-SOURCE"
+      ],
+      "reason": "Route"
+    },
+    "R10": {
+      "status": "blocked",
+      "journey": "system",
+      "blockedBy": [
+        "ACCESS-INFRA"
+      ],
+      "reason": "Route"
+    },
+    "R11": {
+      "status": "excluded",
+      "journey": "app",
+      "blockedBy": [
+        "D10"
+      ],
+      "reason": "Route"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+SEO Operations Framework
+Copyright 2026 Ruhi Salhotra
+
+Created by Ruhi Salhotra.
+
+You may reuse, adapt and share this work, including commercially, only if you
+credit Ruhi Salhotra as the original creator. Keep this NOTICE file with any
+copy or adaptation, and include this line where people will see it (for
+example in your README, documentation or the "About" section of your tool):
+
+  "Based on the SEO Operations Framework by Ruhi Salhotra
+   (https://github.com/ruhisalhotrahq/seo-operations-framework)."
+
+Code (artifact/, automation/) is licensed under the Apache License 2.0 (see LICENSE).
+Written material (methodology/, prompts/, templates/, integrations/, examples/
+and the Markdown files in the repository root) is licensed under Creative
+Commons Attribution 4.0 International (see LICENSE-docs.md).

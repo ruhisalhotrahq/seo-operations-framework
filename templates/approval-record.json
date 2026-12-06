@@ -1,0 +1,28 @@
+{
+  "_readme": "How every approval is recorded (page approvals, decisions). Status: Reusable template. An approval without a name and a date is refused by the Control Centre.",
+  "page_approval": {
+    "key": "opportunity | brief | product | legal | founder | seo | publishing",
+    "status": "Not requested | Requested | Approved | Rejected | Not required",
+    "by": "{{APPROVER_NAME_AND_ROLE}}",
+    "date": "{{YYYY-MM-DD}}",
+    "note": "{{WHAT_WAS_APPROVED_AND_WHERE_THE_WRITTEN_RECORD_IS}}"
+  },
+  "decision": {
+    "id": "{{D-NUMBER}}",
+    "question": "{{EXACT_QUESTION}}",
+    "why": "{{WHY_IT_IS_NEEDED}}",
+    "blocks": "{{PAGES_OR_TASKS}}",
+    "who": "{{WHO_MUST_ANSWER}}",
+    "team": "Founder | Product | Legal | Operations | Engineering | Marketing / SEO",
+    "need": "A written decision",
+    "requested": "{{YYYY-MM-DD}}",
+    "response": "",
+    "responseReceived": "No",
+    "evidence": "",
+    "decision": "",
+    "status": "Open \u2013 unanswered | Answered \u2013 awaiting approval | Approved | Rejected | Superseded",
+    "approvedBy": "",
+    "approvalDate": "",
+    "kind": "Decision | Question | Conflict | Standing proposal"
+  }
+}

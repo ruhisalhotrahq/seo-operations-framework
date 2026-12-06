@@ -1,0 +1,63 @@
+{
+  "_readme": "Blank company configuration. Copy it into a PRIVATE folder (never commit a filled-in copy to this repository). Replace every value written in double curly brackets. Leave a list empty rather than guessing. Status: Reusable template.",
+  "configVersion": 1,
+  "company": {
+    "name": "{{COMPANY_NAME}}",
+    "legalName": "{{LEGAL_ENTITY_NAME_OR_EMPTY_UNTIL_APPROVED}}",
+    "oneLineDescription": "{{WHAT_THE_COMPANY_DOES_IN_ONE_LINE}}",
+    "markets": ["{{MARKET_1}}"],
+    "audiences": ["{{PRIMARY_AUDIENCE}}", "{{SECONDARY_AUDIENCE_OR_DELETE}}"],
+    "products": [
+      { "name": "{{PRODUCT_NAME}}", "oneLine": "{{APPROVED_ONE_LINE_DESCRIPTION}}", "url": "{{PRODUCT_PAGE_PATH_OR_EMPTY}}" }
+    ],
+    "competitors": ["{{COMPETITOR_NAME}}"]
+  },
+  "websites": {
+    "domains": ["{{PRIMARY_DOMAIN}}"],
+    "primaryDomain": "{{PRIMARY_DOMAIN}}",
+    "cms": "{{CMS_OR_FRAMEWORK_OR_UNKNOWN}}",
+    "searchConsoleProperties": ["{{DOMAIN_PROPERTY_NAME_OR_UNKNOWN}}"],
+    "_note": "Do not put passwords, tokens, API keys or analytics measurement IDs in this file."
+  },
+  "brandIntelligence": {
+    "_note": "Point to the brand system the company already has (brand book, positioning document, brand-system workbook). Do not recreate it here. Copy only the few items the SEO work needs.",
+    "source": "{{LINK_OR_PATH_TO_EXISTING_BRAND_SYSTEM}}",
+    "sourceType": "{{FOR_EXAMPLE_BRAND_BOOK_OR_BRAND_SYSTEM_WORKBOOK}}",
+    "lastReviewed": "{{YYYY-MM-DD}}",
+    "voiceSummary": "{{TWO_OR_THREE_LINES_FROM_THE_BRAND_SYSTEM}}",
+    "approvedClaims": [],
+    "claimsNeedingApproval": [],
+    "forbiddenClaims": [],
+    "terminology": {}
+  },
+  "team": {
+    "roles": ["SEO lead", "Founder", "Product", "Legal", "Engineering", "Operations", "Marketing", "Growth"],
+    "approvers": {
+      "opportunity": "{{ROLE_THAT_APPROVES_NEW_PAGES}}",
+      "brief": "{{ROLE_THAT_APPROVES_BRIEFS}}",
+      "product": "{{ROLE_THAT_APPROVES_PRODUCT_FACTS}}",
+      "legal": "{{ROLE_THAT_APPROVES_LEGAL_AND_PRIVACY_TEXT}}",
+      "founder": "{{ROLE_THAT_APPROVES_COMPANY_VIEWS_AND_PRICING}}",
+      "seo": "{{ROLE_THAT_APPROVES_SEO_REVIEW}}",
+      "publishing": "{{ROLE_THAT_GIVES_WRITTEN_PUBLISHING_APPROVAL}}"
+    }
+  },
+  "scope": {
+    "excludedTopics": [],
+    "standingRules": []
+  },
+  "privacy": {
+    "allowedEmailDomains": ["{{PRIMARY_DOMAIN}}"],
+    "forbiddenSources": [],
+    "personalDataRules": "{{WHAT_PERSONAL_DATA_MUST_NEVER_APPEAR_ON_PAGES}}"
+  },
+  "tools": {
+    "keywordTool": "{{KEYWORD_TOOL_OR_NONE}}",
+    "crawler": "{{CRAWLER_OR_NONE}}",
+    "other": []
+  },
+  "workspace": {
+    "topTaskIds": [],
+    "defaultRole": "SEO lead"
+  }
+}
